@@ -47,6 +47,8 @@
   .tag .row{display:flex;gap:.8cqw;align-items:baseline;justify-content:space-between}
   .tag .row .l{text-align:left}
   .tag .row .v{font-size:2.8cqw}
+  .tag.compacta .row .v{font-size:2.2cqw}
+  .tag.compacta .l{font-size:1.15cqw}
   .rodape-pag{line-height:1.4;border-top:1px solid #f0e4da}
   .rodape-pag button{all:unset;cursor:pointer;display:block;width:100%;padding:10px 16px;font-size:14px;font-weight:600;color:var(--marrom)}
   .rodape-pag button::after{content:" ▾"}
@@ -127,7 +129,7 @@ function tagHTML(t, pi, ti){
   } else if (t.i.length <= 6){
     const c = curtos(t.i);
     corpo = t.i.map((i,k) => `<div class="row"><span class="l">${esc(c[k].slice(0,18))}</span><span class="v">${i.p}</span></div>`).join("");
-  } else if (precos.length <= 4){
+  } else {
     const c = curtos(t.i);
     precos.sort((a,b) => num(a) - num(b));
     corpo = precos.map(p => {
@@ -135,11 +137,12 @@ function tagHTML(t, pi, ti){
       const nome = ks.length === 1 ? c[ks[0]].slice(0,18) : ks.length + " itens";
       return `<div class="row"><span class="l">${esc(nome)}</span><span class="v">${p}</span></div>`;
     }).join("") + `<div class="l">ver todos ›</div>`;
-  } else {
-    const min = t.i.reduce((a,b) => num(a.p) <= num(b.p) ? a : b).p;
-    corpo = `<div class="l">a partir de</div><div class="v"><small>R$</small>${min}</div><div class="l">ver todos ›</div>`;
+    if (precos.length > 5) return tagBase(t, pi, ti, r, corpo, " compacta");
   }
-  return `<div class="tag${t.below?" below":""}" role="button" tabindex="0" style="left:${t.x}%;top:${t.y}%;--r:${r}deg"
+  return tagBase(t, pi, ti, r, corpo, "");
+}
+function tagBase(t, pi, ti, r, corpo, extra){
+  return `<div class="tag${t.below?" below":""}${extra}" role="button" tabindex="0" style="left:${t.x}%;top:${t.y}%;--r:${r}deg"
            data-p="${pi}" data-t="${ti}" aria-label="${esc(t.t)}: ver preços">${corpo}</div>`;
 }
 
