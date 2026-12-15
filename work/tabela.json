@@ -1,0 +1,3882 @@
+[
+{
+"cod": "1",
+"nome": "ABRIDOR DE LATAS DUPLA AÇAO C/12",
+"preco": "24,90"
+},
+{
+"cod": "639",
+"nome": "ABSORVENTE IMTIMUS GEL C/ABAS C/ 12 UNID",
+"preco": "55,10"
+},
+{
+"cod": "638",
+"nome": "ABSORVENTE SEMPRE LIVRE C/ABAS C/12 UNID",
+"preco": "47,90"
+},
+{
+"cod": "3",
+"nome": "ABSORVENTE SYM C\\ ABAS SUAVE ROXO C/12 UNID",
+"preco": "38,30"
+},
+{
+"cod": "4",
+"nome": "ABSORVENTE SYM NOTURNO C\\ ABAS SUAVE C/12 UNID",
+"preco": "55,10"
+},
+{
+"cod": "449",
+"nome": "ABSORVENTE SYM TOTAL PROTECT C/ABAS (LARANJA) C/12",
+"preco": "44,30"
+},
+{
+"cod": "5",
+"nome": "AÇAFRÃO",
+"preco": "1,59"
+},
+{
+"cod": "605",
+"nome": "AÇAFRAO ( POTE DE 50 GR ) REMART",
+"preco": "7,29"
+},
+{
+"cod": "6",
+"nome": "ACETONA FARMAX 100 ML",
+"preco": "35,90"
+},
+{
+"cod": "573",
+"nome": "ACHOCOLATADO EM PO NUTRIWAY SACHE 400 GR",
+"preco": "4,69"
+},
+{
+"cod": "7",
+"nome": "ACHOCOLATADO EM PO TODDY 200 GR",
+"preco": "7,39"
+},
+{
+"cod": "8",
+"nome": "ACHOCOLATADO EM PO TODDY 370 GR",
+"preco": "10,89"
+},
+{
+"cod": "10",
+"nome": "ADAPTADOR P\\ GARRAFA TERMICA",
+"preco": "2,59"
+},
+{
+"cod": "579",
+"nome": "ADOÇANTE ASSUGRIM 100 ML",
+"preco": "3,59"
+},
+{
+"cod": "523",
+"nome": "ADOÇANTE ZERO CAL LIQUIDO 100 ML",
+"preco": "8,19"
+},
+{
+"cod": "13",
+"nome": "AGUA BORICADA FARMAX 100 ML",
+"preco": "3,59"
+},
+{
+"cod": "283",
+"nome": "AGUA DE COCO DUCOCO 200 ML",
+"preco": "2,39"
+},
+{
+"cod": "14",
+"nome": "AGUA OXIGENADA FARMAX 10 VOL 100 ML",
+"preco": "3,59"
+},
+{
+"cod": "15",
+"nome": "AGUA OXIGENADA FARMAX 20 VOL 100 ML",
+"preco": "27,50"
+},
+{
+"cod": "16",
+"nome": "AGUA OXIGENADA FARMAX 30 VOL 100 ML",
+"preco": "27,50"
+},
+{
+"cod": "17",
+"nome": "AGUA OXIGENADA FARMAX 40 VOL 100 ML",
+"preco": "27,50"
+},
+{
+"cod": "667",
+"nome": "AGUA SANITARIA Q BOA 1 LITRO",
+"preco": "4,59"
+},
+{
+"cod": "21",
+"nome": "AGULHA DE MÃO TAM 1 C\\ 20",
+"preco": "7,60"
+},
+{
+"cod": "22",
+"nome": "AGULHA DE MÃO TAM 3 C\\ 20",
+"preco": "6,40"
+},
+{
+"cod": "23",
+"nome": "AGULHA DE MÃO TAM 6 C\\ 20",
+"preco": "5,80"
+},
+{
+"cod": "18",
+"nome": "ALCOOL GEL NOBRE 500 ML",
+"preco": "7,15"
+},
+{
+"cod": "634",
+"nome": "ALCOOL LIQUIDO (70 GRAU) 1 LITRO",
+"preco": "7,49"
+},
+{
+"cod": "20",
+"nome": "ALCOOL LIQUIDO 92% 1 LITRO",
+"preco": "8,69"
+},
+{
+"cod": "19",
+"nome": "ALCOOL LIQUIDO 92% 12X500 ML",
+"preco": "63,50"
+},
+{
+"cod": "25",
+"nome": "ALGODÃO APOLO CAIXINHA 25 GR",
+"preco": "1,99"
+},
+{
+"cod": "26",
+"nome": "ALGODÃO APOLO CAIXINHA 50 GR",
+"preco": "2,99"
+},
+{
+"cod": "24",
+"nome": "ALGODÃO BOLA PACOTE 50 GR",
+"preco": "3,59"
+},
+{
+"cod": "674",
+"nome": "ALHO FRITO ( POTE 40 GR ) REMART",
+"preco": "9,69"
+},
+{
+"cod": "27",
+"nome": "ALICATE MUNDIAL AÇO",
+"preco": "21,50"
+},
+{
+"cod": "28",
+"nome": "ALICATE MUNDIAL SANDY C/ LIXA PAPEL",
+"preco": "9,29"
+},
+{
+"cod": "272",
+"nome": "AMACIANTE YPE 2 LITROS ACONCHEGO AZUL",
+"preco": "10,19"
+},
+{
+"cod": "598",
+"nome": "AMACIANTE YPE 5OO ML ACONCHEGO AZUL",
+"preco": "3,69"
+},
+{
+"cod": "708",
+"nome": "AMEIXA SECA SEM CAROÇO 70 GR",
+"preco": "4,69"
+},
+{
+"cod": "544",
+"nome": "AMENDOIM CHOCOLATE 70 GR",
+"preco": "2,29"
+},
+{
+"cod": "702",
+"nome": "AMENDOIM COLORIDO 70 GR",
+"preco": "2,29"
+},
+{
+"cod": "642",
+"nome": "AMENDOIM CURRASCO POTE 190 GR",
+"preco": "6,49"
+},
+{
+"cod": "637",
+"nome": "AMENDOIM JAPONES CLASSIC 70 GR",
+"preco": "3,20"
+},
+{
+"cod": "448",
+"nome": "AMENDOIM NATURAL POTE 190 GR",
+"preco": "6,49"
+},
+{
+"cod": "472",
+"nome": "AMENDOIM PIMENTA POTE 190 GR",
+"preco": "6,49"
+},
+{
+"cod": "776",
+"nome": "AMENDOIM SALSA E CEBOLA POTE 190 GR",
+"preco": "6,49"
+},
+{
+"cod": "654",
+"nome": "AMIDO DE MILHO MAIZENA 200G",
+"preco": "4,89"
+},
+{
+"cod": "672",
+"nome": "AMOEBA MASSINHA PARA BRINCAR 110 GR",
+"preco": "6,59"
+},
+{
+"cod": "29",
+"nome": "AMONIA FARMAX 100 ML",
+"preco": "27,50"
+},
+{
+"cod": "577",
+"nome": "ANADOR COMPRIMIDO CATELA C/4 UNIDADES",
+"preco": "4,95"
+},
+{
+"cod": "30",
+"nome": "APAR PROBAK II C/ 28 + 2 DE 3 LAMINAS",
+"preco": "49,50"
+},
+{
+"cod": "a9",
+"nome": "APARELHO BARB BIC CONFORT 3 LAMINAS C/12 UNIDADES",
+"preco": "50,90"
+},
+{
+"cod": "31",
+"nome": "APARELHO P/ BARBEAR METAL",
+"preco": "5,20"
+},
+{
+"cod": "609",
+"nome": "APARELHO PRESTOBARBA 3 LAMINAS CHAMPIONS C/12",
+"preco": "63,50"
+},
+{
+"cod": "32",
+"nome": "APARELHO PRESTOBARBA C/ 24 + 2 DE 3 LAMINAS",
+"preco": "64,90"
+},
+{
+"cod": "33",
+"nome": "APONTADOR FABER CASTEL C/LIXEIRA GRANDE",
+"preco": "4,39"
+},
+{
+"cod": "34",
+"nome": "ASSOLAN C/ 20",
+"preco": "29,90"
+},
+{
+"cod": "36",
+"nome": "AVENTAL 47X70",
+"preco": "11,39"
+},
+{
+"cod": "37",
+"nome": "AZEITONA POUCH COM CAROÇO FONTINI 150 GR",
+"preco": "3,55"
+},
+{
+"cod": "38",
+"nome": "AZEITONA POUCH FATIADA FONTINI 120 GR",
+"preco": "4,99"
+},
+{
+"cod": "759",
+"nome": "AZEITONA POUCH RECHEADA FONTINI 150 GR",
+"preco": "5,99"
+},
+{
+"cod": "39",
+"nome": "AZEITONA POUCH SEM CAROÇO FONTINI 120 GR",
+"preco": "5,29"
+},
+{
+"cod": "783",
+"nome": "AZEITONA SAFRA REAL FATIADA 150 GR",
+"preco": "4,19"
+},
+{
+"cod": "784",
+"nome": "AZEITONA SAFRA REAL SEM CAROÇO 150 GR",
+"preco": "4,39"
+},
+{
+"cod": "683",
+"nome": "BALA AZEDINHA DE IORGUTE 500 GR",
+"preco": "8,19"
+},
+{
+"cod": "41",
+"nome": "BALA AZEDINHA MACIA MORANGO 500 GR",
+"preco": "8,19"
+},
+{
+"cod": "2",
+"nome": "BALA AZEDINHA MACIA UVA 500 GR",
+"preco": "8,19"
+},
+{
+"cod": "42",
+"nome": "BALA BUTTER TOFFER CHOCOLATE 400 GR",
+"preco": "16,95"
+},
+{
+"cod": "681",
+"nome": "BALA CHITA SORTIDA 500 GR",
+"preco": "8,19"
+},
+{
+"cod": "704",
+"nome": "BALA DE MENTA MASTIGAVEL SANTA RITA 500 GR",
+"preco": "8,19"
+},
+{
+"cod": "611",
+"nome": "BALA EMBARE CARAMELO DE LEITE ORIGINAL 660G",
+"preco": "18,30"
+},
+{
+"cod": "747",
+"nome": "BALA FINI BANANA 12X15 GR",
+"preco": "11,60"
+},
+{
+"cod": "748",
+"nome": "BALA FINI DENTADURAS 12X15 GR",
+"preco": "11,60"
+},
+{
+"cod": "794",
+"nome": "BALA FINI GELATINAS BANANAS ( 80 GR )",
+"preco": "4,69"
+},
+{
+"cod": "795",
+"nome": "BALA FINI GELATINAS BEIJOS ( 80 GR )",
+"preco": "4,69"
+},
+{
+"cod": "793",
+"nome": "BALA FINI GELATINAS DENTADURAS ( 80 GR )",
+"preco": "4,69"
+},
+{
+"cod": "751",
+"nome": "BALA FINI TUBES MOR ACIDO RECHEIO LARANJA 12X15 GR",
+"preco": "10,65"
+},
+{
+"cod": "749",
+"nome": "BALA FINI TUBES MORANGO 12X17 GR",
+"preco": "10,65"
+},
+{
+"cod": "750",
+"nome": "BALA FINI TUBES MORANGO ACIDO 12X15 GR",
+"preco": "10,65"
+},
+{
+"cod": "752",
+"nome": "BALA FINI TUBES TUTTI FRUT ACIDO 12X15 GR",
+"preco": "10,65"
+},
+{
+"cod": "499",
+"nome": "BALA FRUITTELLA MORANGO CREMOSO C/15",
+"preco": "35,90"
+},
+{
+"cod": "444",
+"nome": "BALA GOMETES DE IORGUTE C/30 TUBOS",
+"preco": "21,90"
+},
+{
+"cod": "43",
+"nome": "BALA GOMETES FRUTAS SORTIDAS C/30 TUBOS",
+"preco": "21,90"
+},
+{
+"cod": "786",
+"nome": "BALA HALLS BLUEBERY C/21 UNID",
+"preco": "28,30"
+},
+{
+"cod": "44",
+"nome": "BALA HALLS CEREJA C/21 UNID",
+"preco": "28,30"
+},
+{
+"cod": "47",
+"nome": "BALA HALLS EUCALIPTO C/21 UNID",
+"preco": "28,30"
+},
+{
+"cod": "45",
+"nome": "BALA HALLS EXTRA-FORTE C/21 UNID",
+"preco": "28,30"
+},
+{
+"cod": "48",
+"nome": "BALA HALLS MENTA C/21 UNID",
+"preco": "28,30"
+},
+{
+"cod": "46",
+"nome": "BALA HALLS MORANGO C/21 UNID",
+"preco": "28,30"
+},
+{
+"cod": "665",
+"nome": "BALA HORTELA DURA SANTA RITA 600 GR",
+"preco": "8,19"
+},
+{
+"cod": "49",
+"nome": "BALA ICCEKISS SORTIDA 500 GR",
+"preco": "8,19"
+},
+{
+"cod": "282",
+"nome": "BALA KISSME SORTIDAS",
+"preco": "8,19"
+},
+{
+"cod": "50",
+"nome": "BALA MACIA SANTA RITA SORTIDA 500 GR",
+"preco": "8,19"
+},
+{
+"cod": "57",
+"nome": "BALA MENTOS FRUIT C/16",
+"preco": "33,90"
+},
+{
+"cod": "493",
+"nome": "BALA MENTOS ICCE MINT C/16",
+"preco": "33,90"
+},
+{
+"cod": "542",
+"nome": "BALA MINTY HORTELA DOCILE C/ 40 (PASTILHA)",
+"preco": "28,90"
+},
+{
+"cod": "775",
+"nome": "BALA SANTA RITA CHICLEBOOL 500 GR",
+"preco": "8,19"
+},
+{
+"cod": "446",
+"nome": "BALAO SAO ROQUE N/7 AMARELO C/50 UNIDADES",
+"preco": "8,19"
+},
+{
+"cod": "647",
+"nome": "BALAO SAO ROQUE N/7 AZUL C/50 UNIDADES",
+"preco": "8,19"
+},
+{
+"cod": "648",
+"nome": "BALAO SAO ROQUE N/7 BRANCO C/50 UNIDADES",
+"preco": "8,19"
+},
+{
+"cod": "447",
+"nome": "BALAO SAO ROQUE N/7 PRETO C/50 UNIDADES",
+"preco": "8,19"
+},
+{
+"cod": "651",
+"nome": "BALAO SAO ROQUE N/7 ROSA C/50 UNIDADES",
+"preco": "8,19"
+},
+{
+"cod": "40",
+"nome": "BALAO SAO ROQUE N/7 SORTIDO C/50 UNIDADES",
+"preco": "8,19"
+},
+{
+"cod": "a17",
+"nome": "BALAO SAO ROQUE N/7 VERDE C/50 UNIDADES",
+"preco": "8,19"
+},
+{
+"cod": "650",
+"nome": "BALAO SAO ROQUE N/7 VERMELHO C/50 UNIDADES",
+"preco": "8,19"
+},
+{
+"cod": "51",
+"nome": "BALDE CONCRETO REFORÇADO",
+"preco": "11,80"
+},
+{
+"cod": "450",
+"nome": "BARALHO COPAG 139",
+"preco": "14,30"
+},
+{
+"cod": "709",
+"nome": "BATATA PALHA RUPPERS 100 GR",
+"preco": "4,59"
+},
+{
+"cod": "538",
+"nome": "BATATA POINT CHIPIS FRANGO GRELHADO",
+"preco": "1,45"
+},
+{
+"cod": "52",
+"nome": "BATATA POINT CHIPS COSTELINHA COM LIMÃO",
+"preco": "1,45"
+},
+{
+"cod": "770",
+"nome": "BATATA PRINGLES CHURRASCO 109 GR",
+"preco": "10,95"
+},
+{
+"cod": "769",
+"nome": "BATATA PRINGLES CREME CEBOLA 109 GR",
+"preco": "10,95"
+},
+{
+"cod": "771",
+"nome": "BATATA PRINGLES ORIGINAL 109 GR",
+"preco": "10,95"
+},
+{
+"cod": "774",
+"nome": "BATATA PRINGLES QUEIJO 109 GR",
+"preco": "10,95"
+},
+{
+"cod": "521",
+"nome": "BEBIDA CATUABA SELVAGEM 900 ML",
+"preco": "17,50"
+},
+{
+"cod": "617",
+"nome": "BEBIDA CATUABA SELVAGEM COM AÇAI 9OO ML",
+"preco": "17,50"
+},
+{
+"cod": "592",
+"nome": "BEBIDA CONHAQUE PRESIDENTE 1 LITRO",
+"preco": "14,99"
+},
+{
+"cod": "214",
+"nome": "BEBIDA JURUBEBA CANGACEIRO DO NORTE 600 ML",
+"preco": "10,59"
+},
+{
+"cod": "281",
+"nome": "BEBIDA LACTEA CHOCOMIL CHOCOLATE 200 ML",
+"preco": "1,22"
+},
+{
+"cod": "629",
+"nome": "BEBIDA SYM ICE LEMON COM 6X360 ML",
+"preco": "17,35"
+},
+{
+"cod": "742",
+"nome": "BEBIDA SYM ICE MAÇA VERDE 6X360 ML",
+"preco": "17,35"
+},
+{
+"cod": "743",
+"nome": "BEBIDA SYM ICE MORANGO 6X360 ML",
+"preco": "17,35"
+},
+{
+"cod": "451",
+"nome": "BEBIDA VINHO CANÇAO TINTO SUAVE 750 ML",
+"preco": "13,29"
+},
+{
+"cod": "56",
+"nome": "BEBIDA VINHO CHAPINHA",
+"preco": "11,95"
+},
+{
+"cod": "54",
+"nome": "BEBIDA VINHO DO VALE",
+"preco": "4,75"
+},
+{
+"cod": "591",
+"nome": "BEBIDA VINHO PERGOLA DE 1 LITRO",
+"preco": "23,95"
+},
+{
+"cod": "35",
+"nome": "BEIJAMIM EM CUBO REFORÇADO",
+"preco": "2,95"
+},
+{
+"cod": "58",
+"nome": "BEIJAMIM T COMUM",
+"preco": "1,79"
+},
+{
+"cod": "59",
+"nome": "BICARBONATO 100 GR",
+"preco": "52,70"
+},
+{
+"cod": "60",
+"nome": "BICARBONATO SÓDIO C/ 12",
+"preco": "22,90"
+},
+{
+"cod": "61",
+"nome": "BICO CHUPETA ORTODONTICO",
+"preco": "1,99"
+},
+{
+"cod": "62",
+"nome": "BICO CHUPETA REDONDO",
+"preco": "1,99"
+},
+{
+"cod": "63",
+"nome": "BICO MAMADEIRA",
+"preco": "1,99"
+},
+{
+"cod": "65",
+"nome": "BISC. FOGÃO DA ROÇA COCO 400G",
+"preco": "5,10"
+},
+{
+"cod": "67",
+"nome": "BISC. FOGÃO DA ROÇA CREAM CRAKER 400G",
+"preco": "5,10"
+},
+{
+"cod": "64",
+"nome": "BISC. FOGÃO DA ROÇA LEITE 400G",
+"preco": "5,10"
+},
+{
+"cod": "66",
+"nome": "BISC. FOGÃO DA ROÇA MAIZENA 400G",
+"preco": "5,10"
+},
+{
+"cod": "68",
+"nome": "BISC. FOGÃO DA ROÇA MARIA 400G",
+"preco": "5,10"
+},
+{
+"cod": "69",
+"nome": "BISC. RECHEADO 140G CHOCOLATE",
+"preco": "1,19"
+},
+{
+"cod": "70",
+"nome": "BISC. RECHEADO 140G MORANGO",
+"preco": "1,19"
+},
+{
+"cod": "71",
+"nome": "BISCOITO RECHEADO DANIX CHOCOLATE",
+"preco": "2,75"
+},
+{
+"cod": "663",
+"nome": "BISCOITO RECHEADO DANIX CHOCO-CHOCO",
+"preco": "2,75"
+},
+{
+"cod": "73",
+"nome": "BISCOITO RECHEADO DANIX CHOCOLATE SHAIK",
+"preco": "2,75"
+},
+{
+"cod": "72",
+"nome": "BISCOITO RECHEADO DANIX MORANGO",
+"preco": "2,75"
+},
+{
+"cod": "329",
+"nome": "BOLACHA MARILAN COCO 300 GR",
+"preco": "5,39"
+},
+{
+"cod": "543",
+"nome": "BOLACHA MARILAN CREAM CRACKER 300 GR",
+"preco": "5,39"
+},
+{
+"cod": "699",
+"nome": "BOLACHA MARILAN MAIZENA 300 GR",
+"preco": "5,39"
+},
+{
+"cod": "a12",
+"nome": "BOLACHA MARILAN MARIA 300 GR",
+"preco": "5,39"
+},
+{
+"cod": "311",
+"nome": "BOMBOM OURO BRANCO",
+"preco": "55,00"
+},
+{
+"cod": "714",
+"nome": "BOMBOM SONHO DE VALSA",
+"preco": "55,00"
+},
+{
+"cod": "74",
+"nome": "BOMBRIL C/ 20 UNIDADES",
+"preco": "35,80"
+},
+{
+"cod": "75",
+"nome": "BORRACHA ESCOLAR MERCUR C/20 UNIDADES",
+"preco": "33,90"
+},
+{
+"cod": "76",
+"nome": "BORRACHA ESCOLAR MERCUR C/40 UNIDADES",
+"preco": "44,00"
+},
+{
+"cod": "78",
+"nome": "BORRACHA P/ PANELA PRESSAO SILICONE 7 LITROS",
+"preco": "28,90"
+},
+{
+"cod": "77",
+"nome": "BORRACHA PANELA DE PRESSAO SILICONE 4,5 LITROS",
+"preco": "26,90"
+},
+{
+"cod": "586",
+"nome": "BORRIFADOR 550 ML",
+"preco": "6,79"
+},
+{
+"cod": "79",
+"nome": "BUCHA DUPLA FACE C/12 UNID",
+"preco": "49,20"
+},
+{
+"cod": "82",
+"nome": "BUCHA P/ BANHO VEG. OVAL GRANDE C/12 UNID",
+"preco": "44,30"
+},
+{
+"cod": "85",
+"nome": "BUCHA P/ VASILHA C/ 10",
+"preco": "10,90"
+},
+{
+"cod": "84",
+"nome": "BUCHA VASILHA INOX QUADRADA C/10",
+"preco": "30,90"
+},
+{
+"cod": "83",
+"nome": "BUCHA VASILHA INOX REDONDA C/10",
+"preco": "30,90"
+},
+{
+"cod": "80",
+"nome": "BUCHA VEG. NATURAL C/1 PDÇ C/6",
+"preco": "23,40"
+},
+{
+"cod": "81",
+"nome": "BUCHA VEG. NATURAL C/3 PDÇ C/6",
+"preco": "36,90"
+},
+{
+"cod": "520",
+"nome": "BUSCOPAN COMPOSTO C/ 20 COMPRIMIDOS",
+"preco": "27,90"
+},
+{
+"cod": "86",
+"nome": "CABIDE DE PLÁSTICO PRETO C/10 UNIDADES",
+"preco": "12,39"
+},
+{
+"cod": "87",
+"nome": "CADERNO BROCHURÃO COM PAUTA 60 FOLHAS C/10",
+"preco": "71,90"
+},
+{
+"cod": "567",
+"nome": "CADERNO BROCHURAO SEM PAUTA 60 FOLHAS C/10",
+"preco": "71,90"
+},
+{
+"cod": "525",
+"nome": "CADERNO UNIV 1 MAT 80 FOL FEMININO PACOTE C/4 UND",
+"preco": "47,80"
+},
+{
+"cod": "721",
+"nome": "CADERNO UNIV 1 MAT 80 FOL MASCOLINO PACOTE C/4 UND",
+"preco": "47,80"
+},
+{
+"cod": "640",
+"nome": "CALDO KYNOR BACON 57G C/10",
+"preco": "22,90"
+},
+{
+"cod": "89",
+"nome": "CALDO KYNOR CARNE 57G C/ 10",
+"preco": "22,90"
+},
+{
+"cod": "90",
+"nome": "CALDO KYNOR GALINHA 57G C/10",
+"preco": "22,90"
+},
+{
+"cod": "91",
+"nome": "CANELA EM CASCA 10 GR",
+"preco": "1,59"
+},
+{
+"cod": "92",
+"nome": "CANELA EM PÓ 10 GR",
+"preco": "1,59"
+},
+{
+"cod": "93",
+"nome": "CANELEIRO MOINHO VENTO 30 GR POTE",
+"preco": "5,19"
+},
+{
+"cod": "94",
+"nome": "CANETA BIC CRISTAL AZUL C/ 50",
+"preco": "44,90"
+},
+{
+"cod": "95",
+"nome": "CANETA BIC CRISTAL PRETA C/ 50",
+"preco": "44,90"
+},
+{
+"cod": "96",
+"nome": "CANETA BIC CRISTAL VERMELHA C/ 50",
+"preco": "44,90"
+},
+{
+"cod": "97",
+"nome": "CESTO TELADO",
+"preco": "4,60"
+},
+{
+"cod": "643",
+"nome": "CHA LEAO CAMOMILA 1X10 SACHES",
+"preco": "3,99"
+},
+{
+"cod": "616",
+"nome": "CHA LEAO ERVA DOCE 1X10 SACHES",
+"preco": "3,99"
+},
+{
+"cod": "599",
+"nome": "CHA LEAO HORTELA 1X10 SACHES",
+"preco": "3,99"
+},
+{
+"cod": "11",
+"nome": "CHA MATTE LEAO 250 GR",
+"preco": "8,59"
+},
+{
+"cod": "100",
+"nome": "CHICLETE BABALLO HORTELA",
+"preco": "15,35"
+},
+{
+"cod": "98",
+"nome": "CHICLETE BABALLO MORANGO",
+"preco": "15,35"
+},
+{
+"cod": "101",
+"nome": "CHICLETE BABALLO TUTI-FRUTI",
+"preco": "15,35"
+},
+{
+"cod": "99",
+"nome": "CHICLETE BABALLO UVA",
+"preco": "15,35"
+},
+{
+"cod": "102",
+"nome": "CHICLETE CAIXINHA AMARELO",
+"preco": "33,90"
+},
+{
+"cod": "104",
+"nome": "CHICLETE CAIXINHA TUTI-FRUTI",
+"preco": "33,90"
+},
+{
+"cod": "105",
+"nome": "CHICLETE DANCLETES C/ 15 CART",
+"preco": "25,90"
+},
+{
+"cod": "109",
+"nome": "CHICLETE POOSH HORTELA C/ 40",
+"preco": "6,95"
+},
+{
+"cod": "106",
+"nome": "CHICLETE POOSH MORANGO C/ 40",
+"preco": "6,95"
+},
+{
+"cod": "108",
+"nome": "CHICLETE POOSH TUTI-FRUTI C/ 40",
+"preco": "6,95"
+},
+{
+"cod": "107",
+"nome": "CHICLETE POOSH UVA C/40",
+"preco": "6,95"
+},
+{
+"cod": "111",
+"nome": "CHICLETE TATUAGEM MENTA C/ 100",
+"preco": "9,95"
+},
+{
+"cod": "110",
+"nome": "CHICLETE TATUAGEM MORANGO C/ 100",
+"preco": "9,95"
+},
+{
+"cod": "112",
+"nome": "CHICLETE TATUAGEM TUTI-FRUTI C/ 100",
+"preco": "9,95"
+},
+{
+"cod": "113",
+"nome": "CHICLETE TATUAGEM UVA C/ 100",
+"preco": "9,95"
+},
+{
+"cod": "115",
+"nome": "CHICLETE TRIDENT MELANCIA C/ 21",
+"preco": "39,90"
+},
+{
+"cod": "465",
+"nome": "CHICLETE TRIDENT CANELA C/ 21",
+"preco": "39,90"
+},
+{
+"cod": "789",
+"nome": "CHICLETE TRIDENT HERBAL C/21",
+"preco": "39,90"
+},
+{
+"cod": "117",
+"nome": "CHICLETE TRIDENT HORTELA C/21",
+"preco": "39,90"
+},
+{
+"cod": "116",
+"nome": "CHICLETE TRIDENT INTENSE C/21",
+"preco": "39,90"
+},
+{
+"cod": "118",
+"nome": "CHICLETE TRIDENT MENTA C/ 21",
+"preco": "39,90"
+},
+{
+"cod": "119",
+"nome": "CHICLETE TRIDENT MORANGO C/ 21",
+"preco": "39,90"
+},
+{
+"cod": "713",
+"nome": "CHICLETE TRIDENT TUTI-FRUT C/21",
+"preco": "39,90"
+},
+{
+"cod": "120",
+"nome": "CHICLETE ZONE",
+"preco": "10,45"
+},
+{
+"cod": "336",
+"nome": "CHIMICHURRI MOINHO VENTO 15 GR",
+"preco": "3,29"
+},
+{
+"cod": "701",
+"nome": "CHIMICHURRI PICANTE ( POTE 55 GR ) REMART",
+"preco": "7,89"
+},
+{
+"cod": "758",
+"nome": "CHOC NUCITA NAPOLITANO GRANDE BIG 12X300 GR",
+"preco": "12,69"
+},
+{
+"cod": "121",
+"nome": "CHOCOLATE AMASSYXUP CHOCOLATE C/ 50",
+"preco": "29,90"
+},
+{
+"cod": "124",
+"nome": "CHOCOLATE BATON BRANCO C/ 30",
+"preco": "49,00"
+},
+{
+"cod": "125",
+"nome": "CHOCOLATE BATON PRETO C/ 30",
+"preco": "49,00"
+},
+{
+"cod": "126",
+"nome": "CHOCOLATE BIS BRANCO",
+"preco": "6,09"
+},
+{
+"cod": "127",
+"nome": "CHOCOLATE BIS PRETO",
+"preco": "6,09"
+},
+{
+"cod": "641",
+"nome": "CHOCOLATE BOMBOM GAROTO 220 GR",
+"preco": "13,69"
+},
+{
+"cod": "612",
+"nome": "CHOCOLATE BOMBOM LACTA FAVORITOS 260 GR",
+"preco": "13,69"
+},
+{
+"cod": "528",
+"nome": "CHOCOLATE CARIBE 30X28 GR",
+"preco": "99,00"
+},
+{
+"cod": "128",
+"nome": "CHOCOLATE CHOKITO C/ 30",
+"preco": "81,90"
+},
+{
+"cod": "717",
+"nome": "CHOCOLATE COLORETI FESTA AMARELO C/18",
+"preco": "28,90"
+},
+{
+"cod": "129",
+"nome": "CHOCOLATE DIAMANTE NEGRO C/12 UNIDADES",
+"preco": "43,90"
+},
+{
+"cod": "580",
+"nome": "CHOCOLATE DISQUETI C/24",
+"preco": "36,80"
+},
+{
+"cod": "792",
+"nome": "CHOCOLATE EM BARRA GAROTO AO LEITE 80 GR",
+"preco": "6,95"
+},
+{
+"cod": "130",
+"nome": "CHOCOLATE GRANULADO DORI 120 GR",
+"preco": "4,09"
+},
+{
+"cod": "796",
+"nome": "CHOCOLATE KIT KAT CHOCOLATE BRANCO C/24",
+"preco": "76,60"
+},
+{
+"cod": "623",
+"nome": "CHOCOLATE KIT KAT CHOCOLATE C/24 UNID",
+"preco": "76,60"
+},
+{
+"cod": "131",
+"nome": "CHOCOLATE LAKA C/12 UNIDADES",
+"preco": "43,90"
+},
+{
+"cod": "178",
+"nome": "CHOCOLATE MORANGUETE C/36",
+"preco": "22,90"
+},
+{
+"cod": "132",
+"nome": "CHOCOLATE NUCITA C/ 48",
+"preco": "16,90"
+},
+{
+"cod": "601",
+"nome": "CHOCOLATE NUTELA B-READY C/10",
+"preco": "39,50"
+},
+{
+"cod": "136",
+"nome": "CHOCOLATE PRESTIGIO C/ 30",
+"preco": "81,90"
+},
+{
+"cod": "535",
+"nome": "CHOCOLATE SNICKERS 20X45 GR",
+"preco": "73,90"
+},
+{
+"cod": "624",
+"nome": "CHOCOLATE SUFLAIR C/20 UNIDADES",
+"preco": "105,80"
+},
+{
+"cod": "716",
+"nome": "CHOCOLATE TORTUGUITA BRIGADEIRO C/24",
+"preco": "32,90"
+},
+{
+"cod": "139",
+"nome": "CHOCOLATE TRENTO BRANCO C/ 16",
+"preco": "36,70"
+},
+{
+"cod": "678",
+"nome": "CHOCOLATE TRENTO MOUSSE DE MARACUJA C/16",
+"preco": "36,70"
+},
+{
+"cod": "137",
+"nome": "CHOCOLATE TRENTO PRETO C/ 16",
+"preco": "36,70"
+},
+{
+"cod": "138",
+"nome": "CHOCOLATE TRENTO VERMELHO C/ 16",
+"preco": "36,70"
+},
+{
+"cod": "518",
+"nome": "CHOPP DE VINHO STEMPEL RED 6OO ML",
+"preco": "9,89"
+},
+{
+"cod": "692",
+"nome": "CLORO LIQUIDO MARINA 1 LITRO",
+"preco": "4,29"
+},
+{
+"cod": "140",
+"nome": "COADOR CAFÉ G CABO MADEIRA",
+"preco": "37,80"
+},
+{
+"cod": "141",
+"nome": "COADOR CAFÉ GG",
+"preco": "41,40"
+},
+{
+"cod": "729",
+"nome": "COALHO HA-LA LIQUIDO 200 ML",
+"preco": "10,75"
+},
+{
+"cod": "631",
+"nome": "COCO EM FLOCOS MENINA 100 GR",
+"preco": "4,89"
+},
+{
+"cod": "718",
+"nome": "COCO RALADO MENINA ( 100 GR )",
+"preco": "3,39"
+},
+{
+"cod": "152",
+"nome": "COCO RALADO MENINA 50 GR",
+"preco": "1,75"
+},
+{
+"cod": "143",
+"nome": "COLA ESCOLAR 38 GR",
+"preco": "19,80"
+},
+{
+"cod": "142",
+"nome": "COLA ESCOLAR 90G",
+"preco": "28,70"
+},
+{
+"cod": "442",
+"nome": "COLA INSTANTANEA TEKBOND CARTELA C/12",
+"preco": "16,30"
+},
+{
+"cod": "144",
+"nome": "COLA P/ CANO POLITUBES",
+"preco": "3,10"
+},
+{
+"cod": "145",
+"nome": "COLA RATO",
+"preco": "4,19"
+},
+{
+"cod": "146",
+"nome": "COLA THREE BOND CARTELA COM 12 UNIDADES",
+"preco": "13,95"
+},
+{
+"cod": "644",
+"nome": "COLA THREE BOND SUPER MULTIUSO ( LIQUIDA 20 GR )",
+"preco": "4,89"
+},
+{
+"cod": "693",
+"nome": "COLA ULTRA RAPIDO ALMASUPER 20 GR",
+"preco": "5,29"
+},
+{
+"cod": "147",
+"nome": "COLETOR PARA EXAME",
+"preco": "0,90"
+},
+{
+"cod": "153",
+"nome": "COLHER DE PLÁSTICO C/ 50",
+"preco": "4,39"
+},
+{
+"cod": "149",
+"nome": "COLORAU",
+"preco": "1,59"
+},
+{
+"cod": "519",
+"nome": "COLORAU ( POTE 80 GR ) REMART",
+"preco": "7,99"
+},
+{
+"cod": "706",
+"nome": "COLORAU MOINHO VENTO 15X100 GR",
+"preco": "41,90"
+},
+{
+"cod": "55",
+"nome": "CONDICIONADOR SEDA BABOSA = PREBIOTIC 250 ML",
+"preco": "12,69"
+},
+{
+"cod": "645",
+"nome": "CONDICIONADOR SEDA CACHOS DEFINIDOS 325 ML",
+"preco": "12,69"
+},
+{
+"cod": "151",
+"nome": "CONDICIONADOR SEDA CERAMIDAS 325 ML",
+"preco": "12,69"
+},
+{
+"cod": "738",
+"nome": "CONDICIONADOR SEDA COLAGENO+VITAMINA C 250 ML",
+"preco": "12,69"
+},
+{
+"cod": "534",
+"nome": "CONDICIONADOR SEDA LISO PERFEITO 325 ML",
+"preco": "12,69"
+},
+{
+"cod": "150",
+"nome": "CONDICIONADOR SEDA LUMINOUS UV 300 ML",
+"preco": "12,69"
+},
+{
+"cod": "177",
+"nome": "CONDICIONADOR SEDA MEL ANTI-QUEBRA 325 ML",
+"preco": "12,69"
+},
+{
+"cod": "179",
+"nome": "CONDICIONADOR SEDA PRETO LUMINOSO 325 ML",
+"preco": "12,69"
+},
+{
+"cod": "585",
+"nome": "CONDICIONADOR TOQUE DE SEDA 250 ML",
+"preco": "12,69"
+},
+{
+"cod": "154",
+"nome": "COPO AMERICANO C/ 24",
+"preco": "29,50"
+},
+{
+"cod": "155",
+"nome": "COPO DESCARTAVEL 200ML C/100",
+"preco": "4,95"
+},
+{
+"cod": "157",
+"nome": "CORANTE P/ ROUPA AZUL C/ 6",
+"preco": "23,40"
+},
+{
+"cod": "156",
+"nome": "CORANTE P/ ROUPA PRETO C/ 6",
+"preco": "23,40"
+},
+{
+"cod": "158",
+"nome": "CORDA P/ VARAL 10MT C/ 10",
+"preco": "13,95"
+},
+{
+"cod": "160",
+"nome": "CORTADOR UNHAS PEQUENO",
+"preco": "27,50"
+},
+{
+"cod": "159",
+"nome": "CORTADOR UNHAS GRANDE JUMBO CARTELA C/12 UNIDADES",
+"preco": "59,40"
+},
+{
+"cod": "161",
+"nome": "COTONETE COTON LINE C/ 12",
+"preco": "25,80"
+},
+{
+"cod": "162",
+"nome": "CRAVO DA INDIA 15 GR",
+"preco": "3,49"
+},
+{
+"cod": "163",
+"nome": "CREME DE LEITE 200G",
+"preco": "3,59"
+},
+{
+"cod": "606",
+"nome": "CREME DE PENTEAR SEDA CERAMIDAS 300 ML",
+"preco": "9,85"
+},
+{
+"cod": "670",
+"nome": "CREME DE PENTEAR SEDA LISO PERFEITO 300 ML",
+"preco": "9,85"
+},
+{
+"cod": "431",
+"nome": "CREME DE PENTEAR SEDA TOQUE DE SEDA 300 ML",
+"preco": "9,85"
+},
+{
+"cod": "621",
+"nome": "CREME DENTAL CLOSE UP HORTELA AZUL",
+"preco": "39,90"
+},
+{
+"cod": "164",
+"nome": "CREME DENTAL CLOSE UP MENTA AMERICANA VERMELHO",
+"preco": "39,90"
+},
+{
+"cod": "622",
+"nome": "CREME DENTAL CLOSE UP MENTA VERDE",
+"preco": "39,90"
+},
+{
+"cod": "a6",
+"nome": "CREME DENTAL COLGATE 3X180 GR",
+"preco": "26,85"
+},
+{
+"cod": "165",
+"nome": "CREME DENTAL COLGATE 50G",
+"preco": "39,50"
+},
+{
+"cod": "166",
+"nome": "CREME DENTAL COLGATE 90G",
+"preco": "62,30"
+},
+{
+"cod": "168",
+"nome": "CREME DENTAL ORAL B 12X70G",
+"preco": "40,70"
+},
+{
+"cod": "550",
+"nome": "CREME DENTAL SORRISO 70G",
+"preco": "35,00"
+},
+{
+"cod": "551",
+"nome": "CREME DENTAL SORRISO 90G",
+"preco": "45,40"
+},
+{
+"cod": "566",
+"nome": "CREME DENTAL TOTAL 12 ORIGINAL MINT 90 GR",
+"preco": "11,69"
+},
+{
+"cod": "167",
+"nome": "CREME DENTAL TRIPLA AÇÃO COLGATE 90G C/ 12",
+"preco": "70,80"
+},
+{
+"cod": "541",
+"nome": "CREME HIDRATANTE SKALA MANTEIGA DE KARITE 400 ML",
+"preco": "7,39"
+},
+{
+"cod": "545",
+"nome": "CREME PENTEAR SEDA BABOSA + PREBIOTIC 300 ML",
+"preco": "9,85"
+},
+{
+"cod": "181",
+"nome": "CREME PENTEAR SEDA COLAGENO + VITAMINA C 300 ML",
+"preco": "9,85"
+},
+{
+"cod": "710",
+"nome": "CREME PENTEAR SEDA LUMINOS UV 300 ML",
+"preco": "9,85"
+},
+{
+"cod": "180",
+"nome": "CREME PENTEAR SEDA PRETO LUMINOSO 300 ML",
+"preco": "9,85"
+},
+{
+"cod": "730",
+"nome": "CUP NOODLES CARNE DEFUMADA 69 GR",
+"preco": "5,19"
+},
+{
+"cod": "323",
+"nome": "CUP NOODLES COSTELA C/CHURRASCO 69 GR",
+"preco": "5,19"
+},
+{
+"cod": "619",
+"nome": "CUP NOODLES GALINHA CAIPIRA 69 GR",
+"preco": "5,19"
+},
+{
+"cod": "172",
+"nome": "CURATIVO BAND-AIDS C/ 40 UNIDADES",
+"preco": "14,30"
+},
+{
+"cod": "171",
+"nome": "CURATIVO COTON C/ 35 UNIDADES",
+"preco": "6,79"
+},
+{
+"cod": "474",
+"nome": "DELIKUKY FESTA 70 GR",
+"preco": "2,29"
+},
+{
+"cod": "744",
+"nome": "DESENF PINHO BRIL SILVESTRE TRADICIONAL 500 ML",
+"preco": "5,29"
+},
+{
+"cod": "211",
+"nome": "DESENGRIPANTE SPRAY CHIMICOLOR 250 ML",
+"preco": "6,89"
+},
+{
+"cod": "173",
+"nome": "DESENTUPIDOR DE VASO",
+"preco": "13,50"
+},
+{
+"cod": "174",
+"nome": "DESENTUPIDOR P/ PIA SANFONADO",
+"preco": "6,50"
+},
+{
+"cod": "657",
+"nome": "DESOD CREME HERBISSIMO HIBISCO 55 GR",
+"preco": "6,99"
+},
+{
+"cod": "88",
+"nome": "DESOD CREME HERBISSIMO SEM PERFUME 55 GR",
+"preco": "6,99"
+},
+{
+"cod": "686",
+"nome": "DESOD CREME HERBISSIMO SENSITIVE 55 GR",
+"preco": "6,99"
+},
+{
+"cod": "649",
+"nome": "DESOD CREME HERBISSIMO TRADICIONAL 55 GR",
+"preco": "6,99"
+},
+{
+"cod": "597",
+"nome": "DESOD CREME HERBISSIMO VANILA 55 GR",
+"preco": "6,99"
+},
+{
+"cod": "571",
+"nome": "DESOD ROLON SKALA MEM EXTREME 60 ML",
+"preco": "6,29"
+},
+{
+"cod": "656",
+"nome": "DESOD ROLON SKALA MEN ACTIVE 60 ML",
+"preco": "6,29"
+},
+{
+"cod": "332",
+"nome": "DESOD ROLON SKALA PROT DO LEITE VEGET 60 ML",
+"preco": "6,29"
+},
+{
+"cod": "334",
+"nome": "DESOD ROLON SKALA ROSAS E AMENDOAS 60 ML",
+"preco": "6,29"
+},
+{
+"cod": "207",
+"nome": "DESODORANTE ABOVE AERO FEM.150 ML- BRANCO",
+"preco": "6,89"
+},
+{
+"cod": "206",
+"nome": "DESODORANTE ABOVE AERO FEM.150 ML- ROSA",
+"preco": "6,89"
+},
+{
+"cod": "205",
+"nome": "DESODORANTE ABOVE AERO MASC EXTREME 150 ML",
+"preco": "6,89"
+},
+{
+"cod": "204",
+"nome": "DESODORANTE ABOVE AERO MASC. 150 ML- VULCAN",
+"preco": "6,89"
+},
+{
+"cod": "a1",
+"nome": "DESODORANTE AERO DOVE ORIGINAL 150 ML",
+"preco": "15,69"
+},
+{
+"cod": "184",
+"nome": "DESODORANTE REXONA AERO FEMININO ANTIBACTERIAL",
+"preco": "14,29"
+},
+{
+"cod": "175",
+"nome": "DESODORANTE REXONA AERO FEMININO BAMBU",
+"preco": "14,29"
+},
+{
+"cod": "183",
+"nome": "DESODORANTE REXONA AERO FEMININO POWER",
+"preco": "14,29"
+},
+{
+"cod": "185",
+"nome": "DESODORANTE REXONA AERO MASCULINO ACTIVE",
+"preco": "14,29"
+},
+{
+"cod": "187",
+"nome": "DESODORANTE REXONA AERO MASCULINO ANTIBACTERIAL",
+"preco": "14,29"
+},
+{
+"cod": "186",
+"nome": "DESODORANTE REXONA AERO MASCULINO V.8",
+"preco": "14,29"
+},
+{
+"cod": "200",
+"nome": "DESODORANTE REXONA ROLON 50ML MASCULINO ANTIBAC.",
+"preco": "9,29"
+},
+{
+"cod": "203",
+"nome": "DESODORANTE REXONA ROLON 50ML FEMININO ANTIBACTERI",
+"preco": "9,29"
+},
+{
+"cod": "201",
+"nome": "DESODORANTE REXONA ROLON 50ML FEMININO BAMBU",
+"preco": "9,29"
+},
+{
+"cod": "202",
+"nome": "DESODORANTE REXONA ROLON 50ML FEMININO POWER",
+"preco": "9,29"
+},
+{
+"cod": "189",
+"nome": "DESODORANTE REXONA ROLON 50ML MASCULINO ACTIVE",
+"preco": "9,29"
+},
+{
+"cod": "188",
+"nome": "DESODORANTE REXONA ROLON 50ML MASCULINO V.8",
+"preco": "9,29"
+},
+{
+"cod": "687",
+"nome": "DETERGENTE YPE CLEAR 500 ML",
+"preco": "2,65"
+},
+{
+"cod": "688",
+"nome": "DETERGENTE YPE COCO 500 ML",
+"preco": "2,65"
+},
+{
+"cod": "689",
+"nome": "DETERGENTE YPE LIMAO 500 ML",
+"preco": "2,65"
+},
+{
+"cod": "690",
+"nome": "DETERGENTE YPE MAÇA 500 ML",
+"preco": "2,65"
+},
+{
+"cod": "691",
+"nome": "DETERGENTE YPE NEUTRO 500 ML",
+"preco": "2,65"
+},
+{
+"cod": "287",
+"nome": "DIPIRONA 1 GRAMA CAIXA COM 10 COMPRIMIDO",
+"preco": "9,99"
+},
+{
+"cod": "530",
+"nome": "DIPIRONA COMPRIMIDO C/ 10",
+"preco": "2,99"
+},
+{
+"cod": "529",
+"nome": "DIPIRONA GOTA",
+"preco": "2,15"
+},
+{
+"cod": "733",
+"nome": "DOCILE CANUDINHO MOR CITRICO UNICORNIO 12X15 GR",
+"preco": "7,95"
+},
+{
+"cod": "732",
+"nome": "DOCILE CANUDINHO MORANGO 12X15 GR",
+"preco": "7,95"
+},
+{
+"cod": "564",
+"nome": "DOCILE CANUDINHO MORANGO CITRICO 12X15 GR",
+"preco": "7,95"
+},
+{
+"cod": "a5",
+"nome": "DOCILE CANUDINHO TUTI FRUTI CITRICO 12X15 GR",
+"preco": "7,95"
+},
+{
+"cod": "324",
+"nome": "DOCILE GELATINES MINI AMORAS 12X15 GR",
+"preco": "8,45"
+},
+{
+"cod": "a4",
+"nome": "DOCILE GELATINES MINI BANANA 12X15 GR",
+"preco": "8,45"
+},
+{
+"cod": "341",
+"nome": "DOCILE GELATINES MINI BEIJO 12X15 GR",
+"preco": "8,45"
+},
+{
+"cod": "176",
+"nome": "DOCILE GELATINES MINI DENTE VAMP CITRICO 12X15 GR",
+"preco": "8,45"
+},
+{
+"cod": "666",
+"nome": "DORFLEX CAIXA COM 36 UNIDADES",
+"preco": "23,95"
+},
+{
+"cod": "208",
+"nome": "DUREPOX 100G",
+"preco": "9,95"
+},
+{
+"cod": "209",
+"nome": "DUREPOX 50G",
+"preco": "5,95"
+},
+{
+"cod": "212",
+"nome": "DUREX GRANDE C/ 10",
+"preco": "19,50"
+},
+{
+"cod": "210",
+"nome": "DUREX PEQUENO C/10 DE 10 METROS",
+"preco": "10,90"
+},
+{
+"cod": "213",
+"nome": "EBULIDOR",
+"preco": "23,95"
+},
+{
+"cod": "522",
+"nome": "ENGOV COMPRIMIDO C/ 6",
+"preco": "7,39"
+},
+{
+"cod": "625",
+"nome": "ENXAGUANTE BUCAL PREDENTE MENTA SUAVE AZUL 500 ML",
+"preco": "13,90"
+},
+{
+"cod": "626",
+"nome": "ENXAGUANTE BUCAL PREDENTE MENTA VERDE 500 ML",
+"preco": "13,90"
+},
+{
+"cod": "215",
+"nome": "ERVA DOCE",
+"preco": "1,59"
+},
+{
+"cod": "517",
+"nome": "ERVAS FINAS ( POTE 30 GR ) REMART",
+"preco": "10,25"
+},
+{
+"cod": "216",
+"nome": "ERVILHA FUGINI SACHE 170 GR",
+"preco": "2,99"
+},
+{
+"cod": "217",
+"nome": "ESCOVA DENTAL CLEAN-B MEDIA C/ 12",
+"preco": "21,50"
+},
+{
+"cod": "219",
+"nome": "ESCOVA LAVAR ROUPAS DE MADEIRA CONDOR",
+"preco": "2,49"
+},
+{
+"cod": "218",
+"nome": "ESCOVA LAVAR ROUPAS DE PLÁSTICO",
+"preco": "3,85"
+},
+{
+"cod": "553",
+"nome": "ESCOVINHA PLASTICA PARA UNHAS",
+"preco": "3,19"
+},
+{
+"cod": "221",
+"nome": "ESPELHO BANHEIRO Nº 12",
+"preco": "3,69"
+},
+{
+"cod": "222",
+"nome": "ESPELHO BANHEIRO Nº 16",
+"preco": "5,19"
+},
+{
+"cod": "220",
+"nome": "ESPELHO BANHEIRO Nº 20",
+"preco": "8,25"
+},
+{
+"cod": "223",
+"nome": "ESPETO CHURRASCO BAMBU 10X50",
+"preco": "37,50"
+},
+{
+"cod": "225",
+"nome": "ESSENCIA CITRONELA 140ML AROMATEC",
+"preco": "5,89"
+},
+{
+"cod": "226",
+"nome": "ESSENCIA EUCALIPTO 140ML AROMATEC",
+"preco": "5,89"
+},
+{
+"cod": "227",
+"nome": "ESSENCIA LAVANDA 140ML AROMATEC",
+"preco": "5,89"
+},
+{
+"cod": "228",
+"nome": "ESTRELA INOX P/ FEIJÃO 2 LAMINAS",
+"preco": "9,90"
+},
+{
+"cod": "790",
+"nome": "EXTENSAO ELETRICA PRISMATEC 10 METROS",
+"preco": "24,90"
+},
+{
+"cod": "229",
+"nome": "EXTENSÃO ELÉTRICA PRISMATEC 3 METROS",
+"preco": "12,65"
+},
+{
+"cod": "230",
+"nome": "EXTENSÃO ELÉTRICA PRISMATEC 5 METROS",
+"preco": "15,65"
+},
+{
+"cod": "791",
+"nome": "EXTENSAO ELETRICA REFORÇADA CABO PP 10 METROS",
+"preco": "33,90"
+},
+{
+"cod": "231",
+"nome": "EXTRATO DE PROPOLIS",
+"preco": "5,39"
+},
+{
+"cod": "233",
+"nome": "EXTRATO DE TOMATE ELEFANTE 310 GR POTE",
+"preco": "7,25"
+},
+{
+"cod": "234",
+"nome": "EXTRATO DE TOMATE ELEFANTE PEQUENO 130G",
+"preco": "3,99"
+},
+{
+"cod": "232",
+"nome": "EXTRATO TOMATE COPO 190G OLÉ",
+"preco": "3,29"
+},
+{
+"cod": "325",
+"nome": "FARINHA DE MILHO ROCINHA 500 GR",
+"preco": "3,95"
+},
+{
+"cod": "235",
+"nome": "FEIJOADA ANGLO 430G",
+"preco": "12,69"
+},
+{
+"cod": "236",
+"nome": "FERMENTO PÓ ROYAL 100G",
+"preco": "3,95"
+},
+{
+"cod": "237",
+"nome": "FILTRO PAPEL BRIGITA C/ 6",
+"preco": "23,90"
+},
+{
+"cod": "a13",
+"nome": "FILTRO PAPEL MELITA (102) PACOTE C/6 UNIDADES",
+"preco": "26,95"
+},
+{
+"cod": "238",
+"nome": "FILTRO PAPEL MELITA C/ 6",
+"preco": "28,14"
+},
+{
+"cod": "239",
+"nome": "FILTRO PERMANENTE 103 CAFÉ",
+"preco": "3,09"
+},
+{
+"cod": "240",
+"nome": "FIO DENTAL 100MT",
+"preco": "3,85"
+},
+{
+"cod": "242",
+"nome": "FITA CREPE 3 M 50 MTS C/6",
+"preco": "38,30"
+},
+{
+"cod": "169",
+"nome": "FITA ISOLANTE ANT-CHAMA 10X20 METROS",
+"preco": "39,90"
+},
+{
+"cod": "241",
+"nome": "FITA ISOLANTE ANTI CHAMA C/ 5 MTS 3M",
+"preco": "34,90"
+},
+{
+"cod": "602",
+"nome": "FITA ISOLANTE ANTICHAMA COM 10 UND DE 10 MTS",
+"preco": "26,90"
+},
+{
+"cod": "243",
+"nome": "FITA LARGA P/ EMBALAR MARRON C/ 5",
+"preco": "16,45"
+},
+{
+"cod": "244",
+"nome": "FITA LARGA P/ EMBALAR TRANSPARENTE C/ 4",
+"preco": "13,20"
+},
+{
+"cod": "245",
+"nome": "FITA VEDA ROSCA 12X10 MT",
+"preco": "14,95"
+},
+{
+"cod": "247",
+"nome": "FLANELA P/ LIMPEZA GRANDE 40X60",
+"preco": "26,30"
+},
+{
+"cod": "246",
+"nome": "FLANELA P/ LIMPEZA PEQUENA 30X50",
+"preco": "19,50"
+},
+{
+"cod": "252",
+"nome": "FOSFORO GABOARTE C/ 10",
+"preco": "33,50"
+},
+{
+"cod": "568",
+"nome": "FOSFORO PINHEIRO COM 10 UND",
+"preco": "36,90"
+},
+{
+"cod": "250",
+"nome": "FRALDA PERSONAL JUMBO GRANDE",
+"preco": "22,90"
+},
+{
+"cod": "249",
+"nome": "FRALDA PERSONAL JUMBO MÉDIA",
+"preco": "22,90"
+},
+{
+"cod": "251",
+"nome": "FRALDA PERSONAL JUMBO XG",
+"preco": "22,90"
+},
+{
+"cod": "290",
+"nome": "FUMO SABIA PRETO 25 GR",
+"preco": "3,89"
+},
+{
+"cod": "255",
+"nome": "FUNIL PLASTICO",
+"preco": "3,19"
+},
+{
+"cod": "253",
+"nome": "GARFO PLÁSTICO PACOTE C/ 50",
+"preco": "4,39"
+},
+{
+"cod": "266",
+"nome": "GEL AZUL GARRAFINHA 250 GR",
+"preco": "6,99"
+},
+{
+"cod": "264",
+"nome": "GEL INCOLOR GARRAFINHA 250 GR",
+"preco": "6,99"
+},
+{
+"cod": "256",
+"nome": "GEL POTE AZUL 240 GR",
+"preco": "5,39"
+},
+{
+"cod": "248",
+"nome": "GEL POTE INCOLOR 240 GR",
+"preco": "5,39"
+},
+{
+"cod": "263",
+"nome": "GELADAO COM 20 UNIDADES",
+"preco": "12,90"
+},
+{
+"cod": "262",
+"nome": "GELADINHO PEQUENO C/ 40",
+"preco": "12,90"
+},
+{
+"cod": "261",
+"nome": "GELATINA APITE ABACAXI",
+"preco": "1,39"
+},
+{
+"cod": "260",
+"nome": "GELATINA APITE LIMÃO",
+"preco": "1,39"
+},
+{
+"cod": "259",
+"nome": "GELATINA APITE MARACUJA",
+"preco": "1,39"
+},
+{
+"cod": "257",
+"nome": "GELATINA APITE MORANGO",
+"preco": "1,39"
+},
+{
+"cod": "258",
+"nome": "GELATINA APITE UVA",
+"preco": "1,39"
+},
+{
+"cod": "267",
+"nome": "GELATINA INCOLOR COOM 2 UNID",
+"preco": "4,99"
+},
+{
+"cod": "268",
+"nome": "GLICERINA",
+"preco": "5,75"
+},
+{
+"cod": "269",
+"nome": "GOIABADA VAL 300G SACHE",
+"preco": "3,49"
+},
+{
+"cod": "719",
+"nome": "GOMA FESTAS KUKY 70 GR",
+"preco": "2,29"
+},
+{
+"cod": "270",
+"nome": "GRAMPO P/ CABELO",
+"preco": "5,95"
+},
+{
+"cod": "532",
+"nome": "GRIPINEW ADULTO COMPRIMIDO CARTELA C/6 COMPRIMIDO",
+"preco": "2,30"
+},
+{
+"cod": "755",
+"nome": "GROSELIA CELI LITRO",
+"preco": "9,95"
+},
+{
+"cod": "254",
+"nome": "GUARDANAPO C/ 50",
+"preco": "1,89"
+},
+{
+"cod": "552",
+"nome": "GUARDANAPO PARA BALCAO 1,800 UNIDADES",
+"preco": "13,95"
+},
+{
+"cod": "761",
+"nome": "HIDRATANTE MONANGE IRGUTE E AVEIA 200 ML (BRANCO)",
+"preco": "8,89"
+},
+{
+"cod": "636",
+"nome": "HIDRATANTE MONANGE LEITE DE AMENDOAS 200 ML (ROSE)",
+"preco": "8,89"
+},
+{
+"cod": "762",
+"nome": "HIDRATANTE PAIXAO INSPIRADORA 200 ML (BRANCO)",
+"preco": "8,89"
+},
+{
+"cod": "763",
+"nome": "HIDRATANTE PAIXAO IRRESISTIVEL 200 ML (ROXO)",
+"preco": "8,89"
+},
+{
+"cod": "712",
+"nome": "HIDRATANTE PAIXAO TENTADORA 200 ML (VERMELHO)",
+"preco": "8,89"
+},
+{
+"cod": "182",
+"nome": "INSETICIDA ASPIRAL BOA NOITE",
+"preco": "4,59"
+},
+{
+"cod": "271",
+"nome": "INSETICIDA ASPIRAL ALADIM",
+"preco": "3,89"
+},
+{
+"cod": "274",
+"nome": "INSETICIDA BAYGON 380ML",
+"preco": "14,69"
+},
+{
+"cod": "273",
+"nome": "INSETICIDA SBP MULTI INSET 450 ML",
+"preco": "16,99"
+},
+{
+"cod": "276",
+"nome": "ISQUEIRO BIC MAX C/ 12",
+"preco": "53,90"
+},
+{
+"cod": "275",
+"nome": "ISQUEIRO BIC MINI C/ 12",
+"preco": "42,20"
+},
+{
+"cod": "349",
+"nome": "KATCHUP COLONIAL PICANTE 400 GR",
+"preco": "5,59"
+},
+{
+"cod": "114",
+"nome": "KATCHUP COLONIAL TRADICIONAL 400 GR",
+"preco": "5,59"
+},
+{
+"cod": "780",
+"nome": "KATCHUP HEINZ 395 GR",
+"preco": "10,90"
+},
+{
+"cod": "655",
+"nome": "KINDER OVO JOY 16X20 GR",
+"preco": "129,90"
+},
+{
+"cod": "613",
+"nome": "LAMINA FAETTER C/10 UNIDADES",
+"preco": "21,95"
+},
+{
+"cod": "278",
+"nome": "LAMINA LORD C/ 10 CX",
+"preco": "16,90"
+},
+{
+"cod": "279",
+"nome": "LAMINA WILSON C/ 20 CX",
+"preco": "26,90"
+},
+{
+"cod": "285",
+"nome": "LAMPADA DE LED PHILBRA 12 WTS",
+"preco": "3,59"
+},
+{
+"cod": "284",
+"nome": "LAMPADA DE LED PHILBRA 9 WTS",
+"preco": "2,65"
+},
+{
+"cod": "618",
+"nome": "LAMPADA DE LED TECHLUZ 15 WTS",
+"preco": "4,59"
+},
+{
+"cod": "697",
+"nome": "LAMPADA DE LED TECHLUZ 20 WTS",
+"preco": "5,89"
+},
+{
+"cod": "700",
+"nome": "LAMPADA DE LED TECHLUZ 30 WTS",
+"preco": "9,49"
+},
+{
+"cod": "703",
+"nome": "LAMPADA DE LED TECHLUZ 40 WTS",
+"preco": "12,90"
+},
+{
+"cod": "581",
+"nome": "LAMPADA DE LED TECHLUZ 50 WTS",
+"preco": "14,95"
+},
+{
+"cod": "731",
+"nome": "LAMPADA HALOGENA (70 WTS ) PACOTE C/10",
+"preco": "35,90"
+},
+{
+"cod": "614",
+"nome": "LAMPADA HALOGENA 105 WTS PACOTE C10",
+"preco": "39,50"
+},
+{
+"cod": "746",
+"nome": "LAMPADA LED PHILBRA 65 WTS",
+"preco": "32,15"
+},
+{
+"cod": "286",
+"nome": "LAPIS DE COR GRANDE C0M 12 UNIDADES FABER CASTEL",
+"preco": "14,39"
+},
+{
+"cod": "a10",
+"nome": "LAPIS PRETO BIC C/72 UNIDADES",
+"preco": "64,90"
+},
+{
+"cod": "a7",
+"nome": "LAVA PISO DONNA",
+"preco": "8,59"
+},
+{
+"cod": "289",
+"nome": "LEITE COCO MENINA 200G",
+"preco": "3,39"
+},
+{
+"cod": "288",
+"nome": "LEITE CONDENSADO 395 GR",
+"preco": "5,99"
+},
+{
+"cod": "563",
+"nome": "LEITE DE ROSAS 60 ML",
+"preco": "2,49"
+},
+{
+"cod": "684",
+"nome": "LEMON PEPER ( POTE 75 GR ) REMART",
+"preco": "9,99"
+},
+{
+"cod": "633",
+"nome": "LIMP CASA E PERFUME AGRADABLE 500 ML (AZUL)",
+"preco": "4,89"
+},
+{
+"cod": "497",
+"nome": "LIMP CASA E PERFUME MISTERO AMORE 500 ML (VERMELHO",
+"preco": "4,89"
+},
+{
+"cod": "658",
+"nome": "LIMP CASA E PERFUME SENSUALIDAD 500 GR (ROXO)",
+"preco": "4,89"
+},
+{
+"cod": "12",
+"nome": "LIMPA ALUMINIO MARINA 500 ML",
+"preco": "2,95"
+},
+{
+"cod": "695",
+"nome": "LIMPADOR MULTIUSO ORIGINAL AZULIM 500 ML",
+"preco": "2,99"
+},
+{
+"cod": "a3",
+"nome": "LIMPADOR VEJA MULTIUSO ORIGINAL 500 ML",
+"preco": "4,19"
+},
+{
+"cod": "297",
+"nome": "LINHA AZUL MARINHO C/ 10 CX",
+"preco": "19,90"
+},
+{
+"cod": "296",
+"nome": "LINHA BRANCA C/ 10 CX",
+"preco": "19,90"
+},
+{
+"cod": "300",
+"nome": "LINHA CINZA C/ 10 CX",
+"preco": "19,90"
+},
+{
+"cod": "298",
+"nome": "LINHA MARRON C/ 10 CX",
+"preco": "19,90"
+},
+{
+"cod": "292",
+"nome": "LINHA PAPAGAIO 100 JARDAS",
+"preco": "16,70"
+},
+{
+"cod": "293",
+"nome": "LINHA PAPAGAIO 200 JARDAS",
+"preco": "26,30"
+},
+{
+"cod": "294",
+"nome": "LINHA PAPAGAIO 500 JARDAS",
+"preco": "57,50"
+},
+{
+"cod": "295",
+"nome": "LINHA PRETA C/ 10 CX",
+"preco": "19,90"
+},
+{
+"cod": "299",
+"nome": "LINHA VERMELHA C/ 10 CX",
+"preco": "19,90"
+},
+{
+"cod": "301",
+"nome": "LIXA P/ PÉ PVC",
+"preco": "2,59"
+},
+{
+"cod": "303",
+"nome": "LIXA P/ UNHA C/ 100",
+"preco": "15,90"
+},
+{
+"cod": "302",
+"nome": "LIXA PARA UNHA LARGA C/ 50",
+"preco": "16,50"
+},
+{
+"cod": "304",
+"nome": "LOURO FOLHA",
+"preco": "1,59"
+},
+{
+"cod": "307",
+"nome": "LUVA MULTI USO LATEX GRANDE",
+"preco": "4,39"
+},
+{
+"cod": "305",
+"nome": "LUVA MULTI USO LATEX MEDIA",
+"preco": "4,39"
+},
+{
+"cod": "306",
+"nome": "LUVA MULTI USO LATEX PEQUENA",
+"preco": "4,39"
+},
+{
+"cod": "316",
+"nome": "MACARRÃO AVE MARIA FOGAO DA ROÇA",
+"preco": "3,75"
+},
+{
+"cod": "312",
+"nome": "MACARRÃO ESPAGUETE Nº2 FOGÃO DA ROÇA 500 GR",
+"preco": "4,95"
+},
+{
+"cod": "313",
+"nome": "MACARRÃO ESPAGUETE Nº8 FOGAO DA ROÇA",
+"preco": "3,75"
+},
+{
+"cod": "632",
+"nome": "MACARRAO INSTANTANEO CARNE YOLE 65 GR",
+"preco": "1,29"
+},
+{
+"cod": "310",
+"nome": "MACARRÃO INSTANTANEO GALINHA CAIPIRA YOLE 65 GR",
+"preco": "1,29"
+},
+{
+"cod": "308",
+"nome": "MACARRÃO NISSIN CARNE 85 GR",
+"preco": "2,65"
+},
+{
+"cod": "309",
+"nome": "MACARRÃO NISSIN GALINHA CAIPIRA 85GR",
+"preco": "2,55"
+},
+{
+"cod": "673",
+"nome": "MACARRAO NISSIN TOMATE 85 GR",
+"preco": "2,75"
+},
+{
+"cod": "314",
+"nome": "MACARRÃO PADRE NOSSO FOGAO DA ROÇA",
+"preco": "3,75"
+},
+{
+"cod": "315",
+"nome": "MACARRÃO PARAFUSO FOGAO DA ROÇA",
+"preco": "3,75"
+},
+{
+"cod": "53",
+"nome": "MAIONESE FUGINI SACHE180 GR",
+"preco": "2,69"
+},
+{
+"cod": "664",
+"nome": "MAIONESE HALLMANS 500 GR",
+"preco": "9,95"
+},
+{
+"cod": "a16",
+"nome": "MAIONESE HALMANS 250 GR",
+"preco": "7,36"
+},
+{
+"cod": "321",
+"nome": "MAMADEIRA DECORADA",
+"preco": "7,79"
+},
+{
+"cod": "322",
+"nome": "MANTEIGA DE CACAU LABIAL BATON",
+"preco": "1,69"
+},
+{
+"cod": "668",
+"nome": "MANTEIGA DE CACAU ROLON LIQUIDA",
+"preco": "4,29"
+},
+{
+"cod": "326",
+"nome": "MEL BISNAGA 280G",
+"preco": "10,25"
+},
+{
+"cod": "646",
+"nome": "MILHO PIPOCA FOGAO ROÇA 10X500 GR",
+"preco": "31,90"
+},
+{
+"cod": "320",
+"nome": "MILHO PIPOCA MICROONDAS MANTEIGA",
+"preco": "2,59"
+},
+{
+"cod": "318",
+"nome": "MILHO PIPOCA MICROONDAS NATURAL",
+"preco": "2,59"
+},
+{
+"cod": "319",
+"nome": "MILHO PIPOCA PARA MICROONDAS BACON",
+"preco": "2,59"
+},
+{
+"cod": "327",
+"nome": "MILHO VERDE LATA 170 GR",
+"preco": "3,09"
+},
+{
+"cod": "328",
+"nome": "MILHO VERDE SACHE FUGINI 170 GR",
+"preco": "3,09"
+},
+{
+"cod": "685",
+"nome": "MOLHO BARBECUE COLONIAL 400 GR",
+"preco": "5,59"
+},
+{
+"cod": "291",
+"nome": "MOLHO DE PIMENTA DELICIA FONTINI 270 ML",
+"preco": "9,89"
+},
+{
+"cod": "773",
+"nome": "MOLHO DE PIMENTA EXTRA FORTE FONTINI 270 ML",
+"preco": "7,49"
+},
+{
+"cod": "333",
+"nome": "MOLHO DE PIMENTA GOTA MARATA 150ML",
+"preco": "3,49"
+},
+{
+"cod": "772",
+"nome": "MOLHO DE PIMENTA VERMELHA FONTINI 270 ML",
+"preco": "5,99"
+},
+{
+"cod": "734",
+"nome": "MOLHO INGLES BRASINHA 150 ML",
+"preco": "3,49"
+},
+{
+"cod": "698",
+"nome": "MOLHO SACHE DEZ TRADICIONAL 300 GR",
+"preco": "1,39"
+},
+{
+"cod": "335",
+"nome": "MOLHO SACHE FUGINI 3OO GR",
+"preco": "1,79"
+},
+{
+"cod": "524",
+"nome": "NEOSALDINA COMPRIMIDO C/ 30",
+"preco": "34,90"
+},
+{
+"cod": "533",
+"nome": "NEVRALGEX COMPRIMIDO C/20 UNID",
+"preco": "10,69"
+},
+{
+"cod": "148",
+"nome": "NOZ MOSCADA BOLA C/2 UNIDADES",
+"preco": "3,59"
+},
+{
+"cod": "337",
+"nome": "NUTELA 140G",
+"preco": "12,35"
+},
+{
+"cod": "338",
+"nome": "OLEO DE AMENDOAS",
+"preco": "7,89"
+},
+{
+"cod": "339",
+"nome": "OLEO DE MAQUINA C/ 6 UNIDADES",
+"preco": "47,70"
+},
+{
+"cod": "630",
+"nome": "OLEO SEMENTE DE UVA FARMAX",
+"preco": "8,95"
+},
+{
+"cod": "635",
+"nome": "OREGANO ( POTE 15 GR ) REMART",
+"preco": "6,15"
+},
+{
+"cod": "340",
+"nome": "OREGANO PEQUENO",
+"preco": "1,59"
+},
+{
+"cod": "346",
+"nome": "PÁ LIXO CABO CURTO",
+"preco": "2,49"
+},
+{
+"cod": "347",
+"nome": "PÁ P/ LIXO PLÁSTICO CABO LONGO",
+"preco": "5,39"
+},
+{
+"cod": "134",
+"nome": "PAÇOCA CASEIRA ESPETO LEO C/35 UNID",
+"preco": "49,90"
+},
+{
+"cod": "133",
+"nome": "PAÇOCA MORENINHA DO RIO QUADRADA C/50",
+"preco": "20,90"
+},
+{
+"cod": "135",
+"nome": "PAÇOCA MORENINHA DO RIO ROLHA POTE C/50",
+"preco": "21,65"
+},
+{
+"cod": "694",
+"nome": "PAÇOCA MORENINHA DO RIO ZERO AÇUCAR 12X23 GR",
+"preco": "14,90"
+},
+{
+"cod": "660",
+"nome": "PAÇOCA ROLHA MORENINHA RIO CAIXA COM 100 UNIDADES",
+"preco": "29,90"
+},
+{
+"cod": "342",
+"nome": "PALHA DE AÇO Nº 0 COM 20 UND",
+"preco": "27,80"
+},
+{
+"cod": "343",
+"nome": "PALHA DE AÇO Nº 1 COM 20 UND",
+"preco": "27,80"
+},
+{
+"cod": "344",
+"nome": "PALHA DE AÇO Nº 2 COM 20 UND",
+"preco": "27,80"
+},
+{
+"cod": "548",
+"nome": "PALHA LEILA PCT C/10 UNIDADES",
+"preco": "2,99"
+},
+{
+"cod": "345",
+"nome": "PALITO DE DENTE 25X100 GINA",
+"preco": "22,30"
+},
+{
+"cod": "348",
+"nome": "PALITO P/ UNHAS DUAS PONTAS C/50 UNIDADES",
+"preco": "13,00"
+},
+{
+"cod": "351",
+"nome": "PANO CHÃO ALVEJADO GRANDE COM 10 UNID",
+"preco": "55,90"
+},
+{
+"cod": "350",
+"nome": "PANO CHÃO ALVEJADO PEQ COM 10 UNID",
+"preco": "40,50"
+},
+{
+"cod": "352",
+"nome": "PANO CHÃO COLORIDO GRANDE COM 10 UNID",
+"preco": "55,90"
+},
+{
+"cod": "354",
+"nome": "PANO CHÃO CRU GRANDE COM 10 UNID",
+"preco": "49,50"
+},
+{
+"cod": "353",
+"nome": "PANO CHÃO CRU PEQ COM 10 UNID",
+"preco": "36,50"
+},
+{
+"cod": "481",
+"nome": "PANO CHAO XADREZ ESPECIAL C/10 UND",
+"preco": "61,00"
+},
+{
+"cod": "662",
+"nome": "PANO DE CHAO ALVEJADO SUPER GRANDE 65X80 C/10 UNID",
+"preco": "68,90"
+},
+{
+"cod": "756",
+"nome": "PANO DE MICROFIBRA 37X40 C/6 UNIDADES",
+"preco": "20,70"
+},
+{
+"cod": "757",
+"nome": "PANO DE MICROFIBRA 50X72 C/6 UNIDADES",
+"preco": "47,35"
+},
+{
+"cod": "355",
+"nome": "PANO PRATO EST. ALGODÃO",
+"preco": "37,90"
+},
+{
+"cod": "562",
+"nome": "PANTOVIT",
+"preco": "1,39"
+},
+{
+"cod": "356",
+"nome": "PAPAGAIO C/ 12",
+"preco": "21,60"
+},
+{
+"cod": "123",
+"nome": "PAPEL ( A 4) REPORT 1X500 FOLHAS",
+"preco": "28,50"
+},
+{
+"cod": "357",
+"nome": "PAPEL ALUMINIO BOREDA 30X4 METROS",
+"preco": "3,90"
+},
+{
+"cod": "358",
+"nome": "PAPEL ALUMINIO BOREDA 45X4 METROS",
+"preco": "5,69"
+},
+{
+"cod": "797",
+"nome": "PAPEL FILME PVC BOREDA 0.28X30 METROS",
+"preco": "5,89"
+},
+{
+"cod": "103",
+"nome": "PAPEL FILME PVC LUSAFILME 28X30 METROS",
+"preco": "5,79"
+},
+{
+"cod": "475",
+"nome": "PAPEL HIG DUETTO VEVET FOLHA DUPLA 4X30 MTS",
+"preco": "6,59"
+},
+{
+"cod": "359",
+"nome": "PAPEL HIGIENICO PALOMA ( 4X60 METROS )",
+"preco": "6,19"
+},
+{
+"cod": "741",
+"nome": "PAPEL HIGIENICO PALOMA 4X30 METROS",
+"preco": "3,39"
+},
+{
+"cod": "510",
+"nome": "PAPEL TOALHA SNOB 2X50 UNIDADES",
+"preco": "5,89"
+},
+{
+"cod": "735",
+"nome": "PAPRICA DEFUMADA (POTE 80 GR) REMART",
+"preco": "8,15"
+},
+{
+"cod": "720",
+"nome": "PAPRICA DEFUMADA 20 GR",
+"preco": "2,75"
+},
+{
+"cod": "9",
+"nome": "PAPRICA PICANTE ( POTE 80 GR ) REMART",
+"preco": "8,15"
+},
+{
+"cod": "715",
+"nome": "PAPRICA PICANTE 20 GR",
+"preco": "2,75"
+},
+{
+"cod": "561",
+"nome": "PARACETAMOL COMPR CAIXA COM 20 UNIDADES",
+"preco": "6,19"
+},
+{
+"cod": "652",
+"nome": "PASTA PINHO MARINA DE 1 LITRO",
+"preco": "11,25"
+},
+{
+"cod": "500",
+"nome": "PASTILHA LIPEX MARINE (AZUL) C/12",
+"preco": "52,90"
+},
+{
+"cod": "360",
+"nome": "PEDRA NAFITALINA C/ 12",
+"preco": "34,80"
+},
+{
+"cod": "361",
+"nome": "PEDRA SANITARIA LIPEX C/ 12",
+"preco": "19,80"
+},
+{
+"cod": "364",
+"nome": "PENEIRA PLASTICA GRANDE 19 CM",
+"preco": "4,95"
+},
+{
+"cod": "363",
+"nome": "PENEIRA PLASTICA MEDIA 15 CM",
+"preco": "4,05"
+},
+{
+"cod": "362",
+"nome": "PENEIRA PLASTICA - PEQUENA 11 CM",
+"preco": "3,05"
+},
+{
+"cod": "365",
+"nome": "PENTE DE BOLSO C/ 24",
+"preco": "16,90"
+},
+{
+"cod": "590",
+"nome": "PENTE DE CABO FINO COM 24 UNIDADES",
+"preco": "16,90"
+},
+{
+"cod": "589",
+"nome": "PENTE DE CABO GROSSO COM 24 UNIDADES",
+"preco": "16,90"
+},
+{
+"cod": "366",
+"nome": "PENTE DE CASPA C/ 24",
+"preco": "16,90"
+},
+{
+"cod": "367",
+"nome": "PILHA PANASONIC A A A C/40",
+"preco": "51,60"
+},
+{
+"cod": "549",
+"nome": "PILHA PANASSONIC 2 A C/52",
+"preco": "51,60"
+},
+{
+"cod": "331",
+"nome": "PILHA PANASSONIC ALCALINA 2 A C/2 UNIDADES",
+"preco": "6,39"
+},
+{
+"cod": "317",
+"nome": "PILHA PANASSONIC ALCALINA 3 A PALITO C/2 UNIDADES",
+"preco": "6,99"
+},
+{
+"cod": "627",
+"nome": "PILHA PANASSONIC GRANDE C/10 UNIDADES",
+"preco": "37,90"
+},
+{
+"cod": "368",
+"nome": "PILHA RAYOVAC C/48",
+"preco": "44,90"
+},
+{
+"cod": "369",
+"nome": "PIMENTA BIQUINHO 100 GR",
+"preco": "10,59"
+},
+{
+"cod": "370",
+"nome": "PIMENTA BODE VERMELHA 30G",
+"preco": "4,89"
+},
+{
+"cod": "371",
+"nome": "PIMENTA CALABRESA",
+"preco": "1,59"
+},
+{
+"cod": "511",
+"nome": "PIMENTA CALABREZA ( POTE 40 GR ) REMART",
+"preco": "7,89"
+},
+{
+"cod": "372",
+"nome": "PIMENTA CUMARI 30G",
+"preco": "6,29"
+},
+{
+"cod": "376",
+"nome": "PIMENTA DO REINO GRÃO",
+"preco": "2,15"
+},
+{
+"cod": "377",
+"nome": "PIMENTA DO REINO MOIDA 10 GR",
+"preco": "2,15"
+},
+{
+"cod": "374",
+"nome": "PIMENTA MALAGUETA - MEDIA 80G",
+"preco": "9,19"
+},
+{
+"cod": "375",
+"nome": "PIMENTA MALAGUETA LITRO",
+"preco": "25,90"
+},
+{
+"cod": "373",
+"nome": "PIMENTA MALAGUETA PEQUENA 30G",
+"preco": "4,89"
+},
+{
+"cod": "378",
+"nome": "PIMENTEIRO",
+"preco": "5,19"
+},
+{
+"cod": "379",
+"nome": "PINÇA SOBRANCELHA C/ 12",
+"preco": "18,95"
+},
+{
+"cod": "380",
+"nome": "PINGA CANA BOA C/ 12",
+"preco": "31,00"
+},
+{
+"cod": "547",
+"nome": "PINGA DO BARRIL 12X5OO ML",
+"preco": "51,50"
+},
+{
+"cod": "572",
+"nome": "PIRULITO BIG BIG MORANGO COM CHICLETE",
+"preco": "11,95"
+},
+{
+"cod": "531",
+"nome": "PIRULITO BLONG ENERGY GIGANTE",
+"preco": "15,35"
+},
+{
+"cod": "669",
+"nome": "PIRULITO DE CORAÇAO KANTADA C/50",
+"preco": "9,30"
+},
+{
+"cod": "675",
+"nome": "PIRULITO DIPILOKO MORANGO C/15 UNIDADES",
+"preco": "24,95"
+},
+{
+"cod": "9999",
+"nome": "PIRULITO DIPILOKO UVA C/15 UNIDADES",
+"preco": "24,95"
+},
+{
+"cod": "676",
+"nome": "PIRULITO MAÇA DO AMOR C/24 UNID",
+"preco": "12,20"
+},
+{
+"cod": "682",
+"nome": "PIRULITO MASTIGAVEL DORI YORGUTE 50X1",
+"preco": "15,60"
+},
+{
+"cod": "383",
+"nome": "PIRULITO MEGALITO PINTA-LINGUA AZUL C/ 50",
+"preco": "17,50"
+},
+{
+"cod": "382",
+"nome": "PIRULITO MEGALITO SORTIDO C/ 50",
+"preco": "17,50"
+},
+{
+"cod": "570",
+"nome": "PIRULITO POP MANIA NAPOLITANO C/50 UNID",
+"preco": "10,89"
+},
+{
+"cod": "384",
+"nome": "PÓ DESCOLORANTE 20G C/12",
+"preco": "67,40"
+},
+{
+"cod": "385",
+"nome": "PORTA FILTRO 103",
+"preco": "4,15"
+},
+{
+"cod": "386",
+"nome": "PRATO PLASTICO FUNDO 15CM C/ 10",
+"preco": "2,15"
+},
+{
+"cod": "388",
+"nome": "PRATO PLASTICO FUNDO 21CM C/ 10",
+"preco": "3,19"
+},
+{
+"cod": "387",
+"nome": "PRATO PLASTICO RASO 15CM C/ 10",
+"preco": "2,05"
+},
+{
+"cod": "389",
+"nome": "PRATO PLASTICO RASO 21CM C/ 10",
+"preco": "3,09"
+},
+{
+"cod": "390",
+"nome": "PRENDEDOR DE ROUPAS MADEIRA",
+"preco": "1,75"
+},
+{
+"cod": "400",
+"nome": "PRENDEDOR ROUPAS PLASTICO",
+"preco": "3,29"
+},
+{
+"cod": "401",
+"nome": "PRESERVATIVO PRUDENCE C/ 12",
+"preco": "51,40"
+},
+{
+"cod": "671",
+"nome": "PRESERVATIVO SEX FREE TRADICIONAL 12X3 UNIDADES",
+"preco": "29,40"
+},
+{
+"cod": "765",
+"nome": "PURIFICADOR BOM AR AERO CHEIRO DE TALCO 360 ML",
+"preco": "14,25"
+},
+{
+"cod": "745",
+"nome": "PURIFICADOR BOM AR AERO LAVANDA 360 GR",
+"preco": "14,25"
+},
+{
+"cod": "766",
+"nome": "PURIFICADOR BOM AR AERO LIMAO SICILIANO 360 GR",
+"preco": "14,25"
+},
+{
+"cod": "785",
+"nome": "RALADOR INOX 4 FACES COM ALÇA",
+"preco": "13,49"
+},
+{
+"cod": "402",
+"nome": "RALO JAPONES TELA INOX - G",
+"preco": "2,49"
+},
+{
+"cod": "739",
+"nome": "RALO PARA PIA INOX 9 CENTOMETROS LINHA GARBO",
+"preco": "5,95"
+},
+{
+"cod": "403",
+"nome": "REGISTRO DE GÁS VINIGAS COM MANGUEIRA",
+"preco": "30,90"
+},
+{
+"cod": "404",
+"nome": "REGUA ESCOLAR 30 CM TRANSPARENTE",
+"preco": "1,35"
+},
+{
+"cod": "280",
+"nome": "REMOVEDOR ESMALTE SEM ACETONA FARMAX 100 ML",
+"preco": "4,25"
+},
+{
+"cod": "405",
+"nome": "REPARADOR DE PONTAS BRILHO DA SEDA C/ 12",
+"preco": "67,10"
+},
+{
+"cod": "536",
+"nome": "RESFEDRYL C/ 20",
+"preco": "9,95"
+},
+{
+"cod": "406",
+"nome": "RODINHO DE PIA",
+"preco": "3,29"
+},
+{
+"cod": "407",
+"nome": "RODO ENXUGÃO 40CM",
+"preco": "6,75"
+},
+{
+"cod": "408",
+"nome": "RODO ENXUGÃO 60CM",
+"preco": "10,29"
+},
+{
+"cod": "604",
+"nome": "SABAO EM BARRA YPE C/ 5 UNIDADES",
+"preco": "11,79"
+},
+{
+"cod": "764",
+"nome": "SABAO EM PO OMO LAVAGEM PERFEITA 400 GR",
+"preco": "8,39"
+},
+{
+"cod": "498",
+"nome": "SABAO EM PO OMO LAVAGEM PERFEITA 700 GR",
+"preco": "11,99"
+},
+{
+"cod": "628",
+"nome": "SABAO EM PO OMO TODO CICLO 700 GR",
+"preco": "11,99"
+},
+{
+"cod": "594",
+"nome": "SABAO EM PO TIXAN MACIES 400 GR ROSA",
+"preco": "5,99"
+},
+{
+"cod": "596",
+"nome": "SABAO EM PO TIXAN MACIES 800 GR ROSA",
+"preco": "10,99"
+},
+{
+"cod": "593",
+"nome": "SABAO EM PO TIXAN PRIMAVERA 400 GR AZUL",
+"preco": "5,99"
+},
+{
+"cod": "595",
+"nome": "SABAO EM PO TIXAN PRIMAVERA 800 GR AZUL",
+"preco": "10,99"
+},
+{
+"cod": "381",
+"nome": "SABONETE DOVE ORIGINAL 90 GR (POCOTE C/6)",
+"preco": "28,15"
+},
+{
+"cod": "415",
+"nome": "SABONETE FLOR DE YPE AGUA DE COCO (VERDE)",
+"preco": "19,10"
+},
+{
+"cod": "416",
+"nome": "SABONETE FLOR DE YPE FLOR BAUNILHA (ROXO)",
+"preco": "19,10"
+},
+{
+"cod": "413",
+"nome": "SABONETE FLOR DE YPE FLOR DE MAÇA (ROSA)",
+"preco": "19,10"
+},
+{
+"cod": "414",
+"nome": "SABONETE FLOR DE YPE FLOR LARANJEIRA ( AMARELO)",
+"preco": "19,10"
+},
+{
+"cod": "473",
+"nome": "SABONETE FLOR DE YPE GARDENIA E ARGAN (BRANCO)",
+"preco": "19,10"
+},
+{
+"cod": "412",
+"nome": "SABONETE FLOR DE YPE ROSAS BRANCA ( AZUL)",
+"preco": "19,10"
+},
+{
+"cod": "409",
+"nome": "SABONETE LUX BUQUE DE JASMIM BRANCO 12X85G",
+"preco": "29,90"
+},
+{
+"cod": "410",
+"nome": "SABONETE LUX LIRIO AZUL 12X85G",
+"preco": "29,90"
+},
+{
+"cod": "411",
+"nome": "SABONETE LUX ROSAS FRANCESAS 12X85G",
+"preco": "29,90"
+},
+{
+"cod": "608",
+"nome": "SABONETE LUX FLOR DE VERBENA VERDE 12X85G",
+"preco": "29,90"
+},
+{
+"cod": "607",
+"nome": "SABONETE LUX LAVANDA ROXO 12X85G",
+"preco": "29,90"
+},
+{
+"cod": "661",
+"nome": "SABONETE LUX ORQUIDEA NEGRA LILAS 85 GR",
+"preco": "29,90"
+},
+{
+"cod": "777",
+"nome": "SABONETE PALMOLIVE FRAMBOESA 85 GR (VERMELHO)",
+"preco": "28,90"
+},
+{
+"cod": "778",
+"nome": "SABONETE PALMOLIVE KARITE E VITAMINA 85 GR (AZUL)",
+"preco": "28,90"
+},
+{
+"cod": "779",
+"nome": "SABONETE PALMOLIVE PETALAS DE ROSAS 85 GR (ROSA)",
+"preco": "28,90"
+},
+{
+"cod": "417",
+"nome": "SACA ROLHAS CABO METAL",
+"preco": "27,90"
+},
+{
+"cod": "428",
+"nome": "SACO P/ LIXO 100 LTS C/5 REFORÇADO C/ 10/",
+"preco": "43,90"
+},
+{
+"cod": "427",
+"nome": "SACO P/ LIXO 30 LTS C/10 REFORÇADO C/ 10",
+"preco": "37,90"
+},
+{
+"cod": "430",
+"nome": "SACO P/ LIXO 50 LTS C/10 REFORÇADO C/ 10",
+"preco": "43,90"
+},
+{
+"cod": "429",
+"nome": "SACO P/ LIXO 15 LTS C/ 20 REFORÇADO C/ 10",
+"preco": "41,90"
+},
+{
+"cod": "421",
+"nome": "SACOLA REFORÇADA 5KG 30X40",
+"preco": "64,90"
+},
+{
+"cod": "420",
+"nome": "SACOLA REFORÇADA 5KG 40X50",
+"preco": "64,90"
+},
+{
+"cod": "418",
+"nome": "SACOLINHA BRANCA P/ PÃO 30X40 C/ 1000",
+"preco": "34,90"
+},
+{
+"cod": "419",
+"nome": "SACOLINHA BRANCA P/ PÃO 38X48 C/ 1000",
+"preco": "46,90"
+},
+{
+"cod": "653",
+"nome": "SAL DE FRUTAS ENO LARANJA",
+"preco": "1,89"
+},
+{
+"cod": "526",
+"nome": "SAL DE FRUTAS ENO TRADICIONAL",
+"preco": "1,89"
+},
+{
+"cod": "496",
+"nome": "SAL DE PARRILIA ALHO FRITO ( POTE 300 GR ) REMART",
+"preco": "7,99"
+},
+{
+"cod": "767",
+"nome": "SAL PARRILIA CHIMICHURRI ( POTE 300 GR ) REMART",
+"preco": "7,99"
+},
+{
+"cod": "768",
+"nome": "SAL PARRILIA DEFUMADO ( POTE 300 GR ) REMART",
+"preco": "7,99"
+},
+{
+"cod": "485",
+"nome": "SAL PARRILIA TRADICIONAL ARG(POTE 300 GR) REMART",
+"preco": "7,99"
+},
+{
+"cod": "696",
+"nome": "SAL ROSA DO HIMALAIA ( POTE 140 GR ) REMART",
+"preco": "4,69"
+},
+{
+"cod": "a14",
+"nome": "SALGADINHO FABITOS PIMENTA CALABREZA 100 GR",
+"preco": "3,95"
+},
+{
+"cod": "a8",
+"nome": "SALGADINHO PELLETS BACON RUPPERS 10X70 GR",
+"preco": "25,50"
+},
+{
+"cod": "432",
+"nome": "SALSICHA ANGLO 180 GR",
+"preco": "4,89"
+},
+{
+"cod": "434",
+"nome": "SAQUINHO P/ CHUP-CHUP",
+"preco": "1,32"
+},
+{
+"cod": "436",
+"nome": "SARDINHA COQUEIRO NO MOLHO",
+"preco": "6,59"
+},
+{
+"cod": "435",
+"nome": "SARDINHA COQUEIRO NO OLEO",
+"preco": "6,59"
+},
+{
+"cod": "603",
+"nome": "SEMENTE DE GIRASSOL PACHA 500 GR",
+"preco": "4,49"
+},
+{
+"cod": "439",
+"nome": "SHAMPOO SEDA CERAMIDAS 325 ML",
+"preco": "11,39"
+},
+{
+"cod": "443",
+"nome": "SHAMPOO SEDA LISO PERFEITO 325 ML",
+"preco": "11,39"
+},
+{
+"cod": "440",
+"nome": "SHAMPOO SEDA PRETO LUMINOSO 325 ML",
+"preco": "11,39"
+},
+{
+"cod": "782",
+"nome": "SHAMPOO SEDA BABOSA - PREBIOTIC 325 ML",
+"preco": "11,39"
+},
+{
+"cod": "a2",
+"nome": "SHAMPOO SEDA CACHOS DEFINIDOS 325 ML",
+"preco": "11,39"
+},
+{
+"cod": "583",
+"nome": "SHAMPOO SEDA COLAGENO+VITAMINA C 3OO ML",
+"preco": "11,39"
+},
+{
+"cod": "737",
+"nome": "SHAMPOO SEDA FRUTAS VERMELHAS 325 ML",
+"preco": "11,39"
+},
+{
+"cod": "781",
+"nome": "SHAMPOO SEDA HIDRATACAO DIARIA 325 ML",
+"preco": "11,39"
+},
+{
+"cod": "441",
+"nome": "SHAMPOO SEDA JUNTINHOS FROZEN 300 ML",
+"preco": "11,39"
+},
+{
+"cod": "736",
+"nome": "SHAMPOO SEDA JUNTINHOS MOAMA 300 ML",
+"preco": "11,39"
+},
+{
+"cod": "584",
+"nome": "SHAMPOO SEDA LUMINOUS UV 300 ML",
+"preco": "10,89"
+},
+{
+"cod": "438",
+"nome": "SHAMPOO SEDA PREBIOTICOS + BIOTINA 325 ML",
+"preco": "10,89"
+},
+{
+"cod": "479",
+"nome": "SHAMPOO SEDA TOQUE DE SEDA 325 ML",
+"preco": "10,89"
+},
+{
+"cod": "445",
+"nome": "SKALA 12 EM 1 POTE DE 1 KG",
+"preco": "11,29"
+},
+{
+"cod": "452",
+"nome": "SKALA ABACATE POTE DE 1 KG",
+"preco": "11,29"
+},
+{
+"cod": "753",
+"nome": "SKALA BABOSA POTE DE 1 KG",
+"preco": "11,29"
+},
+{
+"cod": "454",
+"nome": "SKALA CERAMIDAS POTE DE 1 KG",
+"preco": "11,29"
+},
+{
+"cod": "728",
+"nome": "SKALA COQUITEL DE FRUTAS POTE DE 1 KG",
+"preco": "11,29"
+},
+{
+"cod": "754",
+"nome": "SKALA MAIS LISOS POTE DE 1 KG",
+"preco": "11,29"
+},
+{
+"cod": "539",
+"nome": "SKALA MORANGO 1 KG",
+"preco": "11,29"
+},
+{
+"cod": "788",
+"nome": "SKALA POTAO DESMAIAD0 1 KG",
+"preco": "11,29"
+},
+{
+"cod": "787",
+"nome": "SKALA POTAO DO AMOR 1 KG",
+"preco": "11,29"
+},
+{
+"cod": "727",
+"nome": "SKALA SOU MAIS CACHOS POTE DE 1 KG",
+"preco": "11,29"
+},
+{
+"cod": "615",
+"nome": "SODA CAUSTICA YARA POTE 950G",
+"preco": "12,95"
+},
+{
+"cod": "527",
+"nome": "SONRISAL TRADICIONAL",
+"preco": "1,35"
+},
+{
+"cod": "433",
+"nome": "SPRAY BUCAL",
+"preco": "5,39"
+},
+{
+"cod": "277",
+"nome": "SUCO DE PIMENTA BRASINHA 150 ML",
+"preco": "5,39"
+},
+{
+"cod": "575",
+"nome": "SUCO FRESH ABACAXI 15X15 GR",
+"preco": "17,85"
+},
+{
+"cod": "680",
+"nome": "SUCO FRESH CAJU 15X15 GR",
+"preco": "17,85"
+},
+{
+"cod": "453",
+"nome": "SUCO FRESH GUARANA 15X15 GR",
+"preco": "17,85"
+},
+{
+"cod": "574",
+"nome": "SUCO FRESH LARANJA 15X15 GR",
+"preco": "17,85"
+},
+{
+"cod": "576",
+"nome": "SUCO FRESH LIMAO 15X15 GR",
+"preco": "17,85"
+},
+{
+"cod": "677",
+"nome": "SUCO FRESH MANGA 15X15 GR",
+"preco": "17,85"
+},
+{
+"cod": "540",
+"nome": "SUCO FRESH MARACUJA 15X15 GR",
+"preco": "17,85"
+},
+{
+"cod": "679",
+"nome": "SUCO FRESH MORANGO 15X15 GR",
+"preco": "17,85"
+},
+{
+"cod": "578",
+"nome": "SUCO FRESH UVA 15X15 GR",
+"preco": "17,85"
+},
+{
+"cod": "460",
+"nome": "SUCO TANG CX C/ 18 ABACAXI",
+"preco": "19,65"
+},
+{
+"cod": "459",
+"nome": "SUCO TANG CX C/ 18 GOIABA",
+"preco": "19,65"
+},
+{
+"cod": "462",
+"nome": "SUCO TANG CX C/ 18 GUARANA",
+"preco": "19,65"
+},
+{
+"cod": "466",
+"nome": "SUCO TANG CX C/ 18 LARANJA",
+"preco": "19,65"
+},
+{
+"cod": "461",
+"nome": "SUCO TANG CX C/ 18 LARANJA C/ MAMÃO",
+"preco": "19,65"
+},
+{
+"cod": "464",
+"nome": "SUCO TANG CX C/ 18 LIMÃO",
+"preco": "19,65"
+},
+{
+"cod": "457",
+"nome": "SUCO TANG CX C/ 18 MANGA",
+"preco": "19,65"
+},
+{
+"cod": "458",
+"nome": "SUCO TANG CX C/ 18 MARACUJA",
+"preco": "19,65"
+},
+{
+"cod": "455",
+"nome": "SUCO TANG CX C/ 18 MORANGO",
+"preco": "19,65"
+},
+{
+"cod": "456",
+"nome": "SUCO TANG CX C/ 18 TANGERINA",
+"preco": "19,65"
+},
+{
+"cod": "463",
+"nome": "SUCO TANG CX C/18 UVA",
+"preco": "19,65"
+},
+{
+"cod": "467",
+"nome": "SUCO VILMA LARANJA",
+"preco": "3,15"
+},
+{
+"cod": "478",
+"nome": "SUCO VILMA LARANJA COM ACEROLA",
+"preco": "3,15"
+},
+{
+"cod": "470",
+"nome": "SUCO VILMA GOIABA",
+"preco": "3,15"
+},
+{
+"cod": "471",
+"nome": "SUCO VILMA LIMÃO",
+"preco": "3,15"
+},
+{
+"cod": "480",
+"nome": "SUCO VILMA MARACUJA",
+"preco": "3,15"
+},
+{
+"cod": "468",
+"nome": "SUCO VILMA MORANGO",
+"preco": "3,15"
+},
+{
+"cod": "469",
+"nome": "SUCO VILMA UVA",
+"preco": "3,15"
+},
+{
+"cod": "482",
+"nome": "TALCO P/ PÉ TRADICIONAL PROTEGE PE 150 GR",
+"preco": "5,69"
+},
+{
+"cod": "569",
+"nome": "TALCO P/PES TENIS PE BARUEL 100G",
+"preco": "10,90"
+},
+{
+"cod": "483",
+"nome": "TAPETE ARTESANAL",
+"preco": "10,20"
+},
+{
+"cod": "a15",
+"nome": "TAPIOCA AMAFIL 500 GR",
+"preco": "4,59"
+},
+{
+"cod": "582",
+"nome": "TEMPERO ALHO E SAL ANJO BRANCO 500 GR",
+"preco": "6,15"
+},
+{
+"cod": "711",
+"nome": "TEMPERO BAIANO ( POTE 50 GR ) REMART",
+"preco": "5,90"
+},
+{
+"cod": "484",
+"nome": "TEMPERO P/CARNES KITANO 60 GR",
+"preco": "3,99"
+},
+{
+"cod": "437",
+"nome": "TEMPERO SAZON PARA CARNES (VERMELHO)",
+"preco": "5,49"
+},
+{
+"cod": "486",
+"nome": "TESOURA ESCOLAR",
+"preco": "4,99"
+},
+{
+"cod": "a11",
+"nome": "TINTA COR&T0N PRETO AZULADO ESPECIAL (1.7)",
+"preco": "13,79"
+},
+{
+"cod": "487",
+"nome": "TINTA COR&TON CASTANHO CLARO 5.0",
+"preco": "13,79"
+},
+{
+"cod": "489",
+"nome": "TINTA COR&TON CASTANHO ESCURO 3.0",
+"preco": "13,79"
+},
+{
+"cod": "488",
+"nome": "TINTA COR&TON CASTANHO MÉDIO 4.0",
+"preco": "13,79"
+},
+{
+"cod": "122",
+"nome": "TINTA COR&TON CHOCOLATE 6.7",
+"preco": "13,79"
+},
+{
+"cod": "490",
+"nome": "TINTA COR&TON LOURO CLARO 8.0",
+"preco": "13,79"
+},
+{
+"cod": "492",
+"nome": "TINTA COR&TON LOURO ESCURO 6.0",
+"preco": "13,79"
+},
+{
+"cod": "491",
+"nome": "TINTA COR&TON LOURO MÉDIO 7.0",
+"preco": "13,79"
+},
+{
+"cod": "494",
+"nome": "TINTA COR&TON PRETO 2.0",
+"preco": "13,79"
+},
+{
+"cod": "495",
+"nome": "TINTA COR&TON PRETO AZULADO 1.0",
+"preco": "13,59"
+},
+{
+"cod": "587",
+"nome": "TOALHINHA UMEDECIDA COM 140 UNIDADES",
+"preco": "9,29"
+},
+{
+"cod": "588",
+"nome": "TOALHINHA UMEDECIDA COM 50 UNIDADES",
+"preco": "4,09"
+},
+{
+"cod": "502",
+"nome": "TORNEIRA P/ FILTRO BRANCA TOQUE",
+"preco": "6,29"
+},
+{
+"cod": "503",
+"nome": "TORNEIRA P/ PIA BRANCA LONGA",
+"preco": "2,90"
+},
+{
+"cod": "504",
+"nome": "TORNEIRA PRETA P/ JARDIM",
+"preco": "2,65"
+},
+{
+"cod": "505",
+"nome": "TOUCA BANHO",
+"preco": "26,30"
+},
+{
+"cod": "506",
+"nome": "UVA PASSAS LA VIOLETEIRA 100 GR",
+"preco": "4,59"
+},
+{
+"cod": "507",
+"nome": "VARAL AÇO 10MT",
+"preco": "1,59"
+},
+{
+"cod": "508",
+"nome": "VARAL AÇO 15MT",
+"preco": "2,29"
+},
+{
+"cod": "422",
+"nome": "VARAL DE AÇO 20 METROS",
+"preco": "2,99"
+},
+{
+"cod": "705",
+"nome": "VASSOURA BIG MAX",
+"preco": "12,89"
+},
+{
+"cod": "509",
+"nome": "VASSOURA SANITARIA",
+"preco": "8,89"
+},
+{
+"cod": "707",
+"nome": "VASSOURA VARRE CANTO PLUS",
+"preco": "11,90"
+},
+{
+"cod": "556",
+"nome": "VELA DE IMAGEM SANTO EXPEDITO",
+"preco": "12,29"
+},
+{
+"cod": "512",
+"nome": "VELA DE IMAGEM SANTO ANTONIO",
+"preco": "12,29"
+},
+{
+"cod": "557",
+"nome": "VELA DE IMAGEM SAO JUDAS TADEU",
+"preco": "12,29"
+},
+{
+"cod": "555",
+"nome": "VELA DE IMAGEM ANJO DA GUARDA",
+"preco": "12,29"
+},
+{
+"cod": "558",
+"nome": "VELA DE IMAGEM NOSSA SENHORA APARECIDA",
+"preco": "12,29"
+},
+{
+"cod": "554",
+"nome": "VELA DE IMAGEM PADRE LIBERIO",
+"preco": "12,29"
+},
+{
+"cod": "559",
+"nome": "VELA DE IMAGEM SANTAS CHAGAS",
+"preco": "12,29"
+},
+{
+"cod": "560",
+"nome": "VELA DE IMAGEM SAO JORGE",
+"preco": "12,29"
+},
+{
+"cod": "514",
+"nome": "VELA P/ FILTRO",
+"preco": "6,59"
+},
+{
+"cod": "501",
+"nome": "VELA PARA FILTRO (COM CARVAO ATIVADO)",
+"preco": "8,19"
+},
+{
+"cod": "546",
+"nome": "VELA SAO DOMINGOS 5F",
+"preco": "3,29"
+},
+{
+"cod": "537",
+"nome": "VELA SAO DOMINGOS 7F",
+"preco": "6,59"
+},
+{
+"cod": "330",
+"nome": "VENENO PARA RATO FENOMENO 24X25 GR",
+"preco": "43,90"
+},
+{
+"cod": "740",
+"nome": "WAFER BAUDUCCO CHOCOLATE 95 GR",
+"preco": "3,39"
+},
+{
+"cod": "610",
+"nome": "WAFER BAUDUCCO MORANGO 92 GR",
+"preco": "3,39"
+},
+{
+"cod": "515",
+"nome": "WAFER DANNY CH0C0LATE 75 GR",
+"preco": "1,35"
+},
+{
+"cod": "516",
+"nome": "WAFER DANNY MORANGO 75 GR",
+"preco": "1,35"
+}
+]

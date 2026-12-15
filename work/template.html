@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remart Distribuidora — Catálogo com preços</title>
+<meta name="description" content="Catálogo da Remart Distribuidora com preço unitário de cada produto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Zilla+Slab:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --marrom:#6b5546; --marrom-esc:#4a3a2f; --pessego:#f3d9c9; --fundo:#fbf6f2;
+    --tag-borda:#e0262b; --tag-num:#1d2f8c; --texto:#2b2420;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:120px}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--texto);background:var(--fundo)}
+  header{position:sticky;top:0;z-index:20;background:rgba(251,246,242,.96);backdrop-filter:blur(6px);
+         border-bottom:1px solid #ead9cc}
+  .topo{max-width:1100px;margin:0 auto;padding:10px 16px 8px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .marca{font-family:"Zilla Slab",serif;color:var(--marrom);line-height:1}
+  .marca b{display:block;font-size:30px;font-weight:600}
+  .marca span{font-size:14px;letter-spacing:.08em}
+  .busca{flex:1;min-width:200px;position:relative}
+  .busca input{width:100%;padding:11px 14px;border:1.5px solid #dcc6b6;border-radius:999px;font:inherit;background:#fff}
+  .busca input:focus{outline:none;border-color:var(--marrom)}
+  nav{max-width:1100px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+  nav a{flex:none;padding:6px 14px;border-radius:999px;background:var(--pessego);color:var(--marrom-esc);
+        text-decoration:none;font-size:14px;font-weight:600}
+  nav a:hover{background:#ebc7b1}
+  main{max-width:1100px;margin:0 auto;padding:18px 16px 40px}
+  .aviso{background:#fff;border:1px solid #ead9cc;border-radius:12px;padding:12px 16px;font-size:14px;margin-bottom:18px}
+  .secao{font-family:"Zilla Slab",serif;color:var(--marrom);font-size:34px;margin:34px 0 12px;font-weight:600}
+  .pagina{background:#fff;border-radius:14px;box-shadow:0 2px 14px rgba(74,58,47,.10);margin:0 auto 26px;max-width:860px;overflow:hidden}
+  .folha{position:relative;container-type:inline-size;line-height:0}
+  .folha img{width:100%;height:auto;display:block}
+  .tag{position:absolute;transform:translate(-50%,-100%) rotate(var(--r,0deg));line-height:1.05;
+       background:#fff;border:max(2px,.32cqw) solid var(--tag-borda);border-radius:.9cqw;
+       padding:.45cqw 1.1cqw .35cqw;box-shadow:0 .3cqw .8cqw rgba(0,0,0,.18);cursor:pointer;
+       font-family:Kalam,cursive;color:var(--tag-num);text-align:center;white-space:nowrap;z-index:2}
+  .tag.below{transform:translate(-50%,8%) rotate(var(--r,0deg))}
+  .tag:hover,.tag:focus-visible{z-index:5;outline:none;box-shadow:0 0 0 .5cqw rgba(224,38,43,.25),0 .4cqw 1cqw rgba(0,0,0,.25)}
+  .tag .v{font-size:3.6cqw;font-weight:700}
+  .tag .v small{font-size:.5em;margin-right:.15em}
+  .tag .l{font-family:Inter,sans-serif;font-size:1.35cqw;color:#555;font-weight:600;letter-spacing:.02em}
+  .tag .row{display:flex;gap:.8cqw;align-items:baseline;justify-content:space-between}
+  .tag .row .l{text-align:left}
+  .tag .row .v{font-size:2.8cqw}
+  .rodape-pag{line-height:1.4;border-top:1px solid #f0e4da}
+  .rodape-pag button{all:unset;cursor:pointer;display:block;width:100%;padding:10px 16px;font-size:14px;font-weight:600;color:var(--marrom)}
+  .rodape-pag button::after{content:" ▾"}
+  .rodape-pag.aberta button::after{content:" ▴"}
+  .lista{display:none;padding:0 16px 14px}
+  .aberta .lista{display:block}
+  .lista h4{margin:12px 0 4px;font-size:13px;color:var(--marrom);text-transform:uppercase;letter-spacing:.04em}
+  .item{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dashed #eee;font-size:14px}
+  .item b{font-family:Kalam,cursive;color:var(--tag-num);font-size:17px;white-space:nowrap}
+  .item .cod{color:#999;font-size:12px;margin-right:6px}
+  #resultados{display:none;position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fff;border:1px solid #e3cfc0;
+              border-radius:12px;max-height:60vh;overflow:auto;box-shadow:0 10px 30px rgba(0,0,0,.15);padding:4px 14px}
+  #resultados.on{display:block}
+  #resultados a{color:var(--marrom);font-size:12px;margin-left:8px;white-space:nowrap}
+  .vazio{padding:12px 0;color:#777;font-size:14px}
+  dialog{border:none;border-radius:16px;padding:0;max-width:520px;width:calc(100% - 24px);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+  dialog::backdrop{background:rgba(40,30,25,.45)}
+  .dlg-topo{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid #eee}
+  .dlg-topo h3{margin:0;font-family:"Zilla Slab",serif;color:var(--marrom);font-size:20px}
+  .dlg-topo button{all:unset;cursor:pointer;font-size:26px;line-height:1;color:#888;padding:0 4px}
+  .dlg-corpo{padding:6px 18px 16px;max-height:65vh;overflow:auto}
+  footer{text-align:center;font-size:13px;color:#7a6a5f;padding:20px 16px 40px}
+  .whats{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:600;
+         padding:12px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+  @media (max-width:600px){
+    .marca b{font-size:24px}
+    .tag .v{font-size:4.6cqw}.tag .row .v{font-size:3.6cqw}.tag .l{font-size:1.9cqw}
+    .secao{font-size:28px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="topo">
+    <div class="marca"><b>Remart</b><span>Distribuidora</span></div>
+    <div class="busca">
+      <input id="q" type="search" placeholder="Buscar produto (ex.: toddy, sabonete, pilha)" autocomplete="off">
+      <div id="resultados"></div>
+    </div>
+  </div>
+  <nav id="nav"></nav>
+</header>
+<main>
+  <div class="aviso">Preço <b>unitário</b> de cada produto. Toque na etiqueta para ver todos os sabores, tamanhos e preços.</div>
+  <div id="catalogo"></div>
+</main>
+<footer>Remart Distribuidora · Preços da tabela de 15/12/2026, sujeitos a alteração sem aviso.</footer>
+<dialog id="dlg"><div class="dlg-topo"><h3 id="dlg-t"></h3><button id="dlg-x" aria-label="Fechar">×</button></div><div class="dlg-corpo" id="dlg-c"></div></dialog>
+
+<script>
+const WHATSAPP = ""; // número com DDD, só dígitos (ex.: "5537999999999"). Vazio = sem botão.
+const DATA = __DATA__;
+
+const brl = p => "R$ " + p;
+const num = p => parseFloat(p.replace(".", "").replace(",", "."));
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+// nome curto: tira as palavras repetidas em todos os itens do grupo
+function curtos(itens){
+  if (itens.length < 2) return itens.map(()=> "");
+  const tok = itens.map(i => i.n.split(/\s+/));
+  const comum = tok[0].filter(w => tok.every(t => t.includes(w)));
+  return tok.map(t => {
+    const resto = t.filter(w => !comum.includes(w));
+    let s = resto.join(" ");
+    if (/^[\d.,X]+$/i.test(s)){ const k = t.lastIndexOf(resto[resto.length-1]); if (t[k+1]) s += " " + t[k+1].toLowerCase(); }
+    return s.replace(/[()]/g,"").trim();
+  });
+}
+
+function tagHTML(t, pi, ti){
+  const precos = [...new Set(t.i.map(i => i.p))];
+  const r = (((pi*7 + ti*13) % 7) - 3) * 0.8;
+  let corpo;
+  if (precos.length === 1){
+    corpo = `<div class="v"><small>R$</small>${precos[0]}</div>` + (t.i.length > 1 ? `<div class="l">cada</div>` : "");
+  } else if (t.i.length <= 6){
+    const c = curtos(t.i);
+    corpo = t.i.map((i,k) => `<div class="row"><span class="l">${esc(c[k].slice(0,18))}</span><span class="v">${i.p}</span></div>`).join("");
+  } else if (precos.length <= 4){
+    const c = curtos(t.i);
+    precos.sort((a,b) => num(a) - num(b));
+    corpo = precos.map(p => {
+      const ks = t.i.map((i,k) => i.p === p ? k : -1).filter(k => k >= 0);
+      const nome = ks.length === 1 ? c[ks[0]].slice(0,18) : ks.length + " itens";
+      return `<div class="row"><span class="l">${esc(nome)}</span><span class="v">${p}</span></div>`;
+    }).join("") + `<div class="l">ver todos ›</div>`;
+  } else {
+    const min = t.i.reduce((a,b) => num(a.p) <= num(b.p) ? a : b).p;
+    corpo = `<div class="l">a partir de</div><div class="v"><small>R$</small>${min}</div><div class="l">ver todos ›</div>`;
+  }
+  return `<div class="tag${t.below?" below":""}" role="button" tabindex="0" style="left:${t.x}%;top:${t.y}%;--r:${r}deg"
+           data-p="${pi}" data-t="${ti}" aria-label="${esc(t.t)}: ver preços">${corpo}</div>`;
+}
+
+function itemHTML(i, pag){
+  return `<div class="item"><span><span class="cod">${esc(i.c)}</span>${esc(i.n)}${pag?` <a href="#pag-${pag}">pág. ${pag}</a>`:""}</span><b>${brl(i.p)}</b></div>`;
+}
+
+const cat = document.getElementById("catalogo"), nav = document.getElementById("nav");
+let html = "", navh = "";
+DATA.pages.forEach((p, pi) => {
+  if (p.sec){ html += `<h2 class="secao" id="sec-${p.n}">${p.sec}</h2>`; navh += `<a href="#sec-${p.n}">${p.sec}</a>`; }
+  if (p.n === 49){ html += `<h2 class="secao" id="sec-49">Farmácia</h2>`; navh += `<a href="#sec-49">Farmácia</a>`; }
+  const tags = p.tags.map((t, ti) => tagHTML(t, pi, ti)).join("");
+  const lista = p.tags.map(t => `<h4>${esc(t.t)}</h4>` + t.i.map(i => itemHTML(i)).join("")).join("");
+  html += `<section class="pagina" id="pag-${p.n}">
+    <div class="folha"><img src="img/p${String(p.n).padStart(2,"0")}.jpg" alt="Catálogo Remart, página ${p.n}" loading="${pi<3?"eager":"lazy"}" width="1158" height="1638">${tags}</div>
+    ${p.tags.length ? `<div class="rodape-pag"><button>Lista de preços desta página</button><div class="lista">${lista}</div></div>` : ""}
+  </section>`;
+});
+if (DATA.outros.length){
+  html += `<h2 class="secao" id="sec-outros">Outros produtos</h2><section class="pagina"><div class="lista" style="display:block;padding-top:8px">${DATA.outros.map(i=>itemHTML(i)).join("")}</div></section>`;
+  navh += `<a href="#sec-outros">Outros</a>`;
+}
+cat.innerHTML = html; nav.innerHTML = navh;
+if (location.hash){ const alvo = document.querySelector(location.hash); if (alvo) alvo.scrollIntoView(); }
+
+cat.addEventListener("click", e => {
+  const b = e.target.closest(".rodape-pag button");
+  if (b){ b.parentElement.classList.toggle("aberta"); return; }
+  const t = e.target.closest(".tag"); if (t) abrir(t);
+});
+cat.addEventListener("keydown", e => { const t = e.target.closest(".tag"); if (t && (e.key==="Enter"||e.key===" ")){ e.preventDefault(); abrir(t);} });
+
+const dlg = document.getElementById("dlg");
+function abrir(el){
+  const t = DATA.pages[el.dataset.p].tags[el.dataset.t];
+  document.getElementById("dlg-t").textContent = t.t;
+  document.getElementById("dlg-c").innerHTML = t.i.map(i => itemHTML(i)).join("");
+  dlg.showModal();
+}
+document.getElementById("dlg-x").onclick = () => dlg.close();
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+
+// busca
+const todos = [];
+DATA.pages.forEach(p => p.tags.forEach(t => t.i.forEach(i => todos.push({...i, pag:p.n, k:norm(i.n+" "+t.t+" "+i.c)}))));
+DATA.outros.forEach(i => todos.push({...i, pag:null, k:norm(i.n+" "+i.c)}));
+const q = document.getElementById("q"), res = document.getElementById("resultados");
+q.addEventListener("input", () => {
+  const termos = norm(q.value).split(/\s+/).filter(Boolean);
+  if (!termos.length){ res.classList.remove("on"); return; }
+  const achados = todos.filter(i => termos.every(w => i.k.includes(w))).slice(0, 60);
+  res.innerHTML = achados.length ? achados.map(i => itemHTML(i, i.pag)).join("") : `<div class="vazio">Nenhum produto encontrado.</div>`;
+  res.classList.add("on");
+});
+res.addEventListener("click", e => { if (e.target.closest("a")) res.classList.remove("on"); });
+document.addEventListener("click", e => { if (!e.target.closest(".busca")) res.classList.remove("on"); });
+
+if (WHATSAPP){
+  const a = document.createElement("a");
+  a.className = "whats"; a.textContent = "Pedir pelo WhatsApp";
+  a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Olá! Vi o catálogo da Remart e quero fazer um pedido.");
+  a.target = "_blank"; a.rel = "noopener";
+  document.body.appendChild(a);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+import json, os, sys, re
+import pymupdf
+sys.path.insert(0, os.path.dirname(__file__))
+from mapa import MAPA, EXTRAS, ABAIXO, SECOES
+
+BASE = 'C:/Users/thais/Desktop/site-remart'
+PDF = 'C:/Users/thais/Downloads/Catálogo Remart 27-11.pdf'
+G = json.load(open(f'{BASE}/work/groups.json', encoding='utf8'))
+T = {r['cod']: r for r in json.load(open(f'{BASE}/work/tabela.json', encoding='utf8'))}
+
+doc = pymupdf.open(PDF)
+W, H = doc[0].rect.width, doc[0].rect.height
+render = '--render' in sys.argv
+os.makedirs(f'{BASE}/img', exist_ok=True)
+
+usados = []
+def itens(codes):
+    out = []
+    for c in codes.split():
+        if c not in T:
+            print('CODIGO NAO ENCONTRADO', c); continue
+        usados.append(c)
+        out.append({'c': c, 'n': T[c]['nome'], 'p': T[c]['preco']})
+    return out
+
+pages = []
+for pg in range(1, len(doc) + 1):
+    if render:
+        pix = doc[pg - 1].get_pixmap(dpi=140)
+        pix.save(f'{BASE}/img/p{pg:02d}.jpg', jpg_quality=80)
+    tags = []
+    for idx, codes in MAPA.get(pg, {}).items():
+        g = G[pg - 1]['groups'][idx]
+        b = g['lb']
+        tags.append({'t': g['label'], 'x': round((b[0] + b[2]) / 2 / W * 100, 2),
+                     'y': round((b[3] if (pg, idx) in ABAIXO else b[1]) / H * 100, 2),
+                     'below': (pg, idx) in ABAIXO, 'i': itens(codes)})
+    for (epg, nome, x, y, codes) in EXTRAS:
+        if epg == pg:
+            tags.append({'t': nome, 'x': x, 'y': y, 'below': False, 'i': itens(codes)})
+    tags.sort(key=lambda t: (round(t['y'] / 4), t['x']))
+    pages.append({'n': pg, 'sec': SECOES.get(pg), 'tags': tags})
+
+# groups.json não tem 'lb' salvo: conferir
+faltando = [c for c in T if c not in usados]
+dup = sorted({c for c in usados if usados.count(c) > 1})
+print('itens usados', len(set(usados)), 'de', len(T), '| repetidos', dup)
+print('FORA DO CATALOGO:', len(faltando))
+for c in faltando: print('  ', c, T[c]['nome'], T[c]['preco'])
+extras = [{'c': c, 'n': T[c]['nome'], 'p': T[c]['preco']} for c in sorted(faltando, key=lambda c: T[c]['nome'])]
+json.dump({'pages': pages, 'outros': extras}, open(f'{BASE}/work/site-data.json', 'w', encoding='utf8'), ensure_ascii=False)
+
+tpl = open(f'{BASE}/work/template.html', encoding='utf8').read()
+data = json.dumps({'pages': pages, 'outros': extras}, ensure_ascii=False, separators=(',', ':'))
+open(f'{BASE}/index.html', 'w', encoding='utf8').write(tpl.replace('__DATA__', data))
+print('index.html ok')
