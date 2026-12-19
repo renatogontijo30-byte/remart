@@ -49,6 +49,8 @@
   .tag .row .v{font-size:2.8cqw}
   .tag.compacta .row .v{font-size:2.2cqw}
   .tag.compacta .l{font-size:1.15cqw}
+  .tag.mini{padding:.35cqw .5cqw .2cqw;border-width:max(1.5px,.28cqw)}
+  .tag.mini .v{font-size:2.6cqw}
   .rodape-pag{line-height:1.4;border-top:1px solid #f0e4da}
   .rodape-pag button{all:unset;cursor:pointer;display:block;width:100%;padding:10px 16px;font-size:14px;font-weight:600;color:var(--marrom)}
   .rodape-pag button::after{content:" ▾"}
@@ -123,6 +125,7 @@ function curtos(itens){
 function tagHTML(t, pi, ti){
   const precos = [...new Set(t.i.map(i => i.p))];
   const r = (((pi*7 + ti*13) % 7) - 3) * 0.8;
+  if (t.g) return tagBase(t, pi, ti, 0, `<div class="v">${t.i[0].p}</div>`, " mini");
   let corpo;
   if (precos.length === 1){
     corpo = `<div class="v"><small>R$</small>${precos[0]}</div>` + (t.i.length > 1 ? `<div class="l">cada</div>` : "");
@@ -156,7 +159,7 @@ DATA.pages.forEach((p, pi) => {
   if (p.sec){ html += `<h2 class="secao" id="sec-${p.n}">${p.sec}</h2>`; navh += `<a href="#sec-${p.n}">${p.sec}</a>`; }
   if (p.n === 49){ html += `<h2 class="secao" id="sec-49">Farmácia</h2>`; navh += `<a href="#sec-49">Farmácia</a>`; }
   const tags = p.tags.map((t, ti) => tagHTML(t, pi, ti)).join("");
-  const lista = p.tags.map(t => `<h4>${esc(t.t)}</h4>` + t.i.map(i => itemHTML(i)).join("")).join("");
+  const lista = p.tags.map((t, k) => (t.g && k && p.tags[k-1].g === t.g ? "" : `<h4>${esc(t.g || t.t)}</h4>`) + t.i.map(i => itemHTML(i)).join("")).join("");
   html += `<section class="pagina" id="pag-${p.n}">
     <div class="folha"><img src="img/p${String(p.n).padStart(2,"0")}.jpg" alt="Catálogo Remart, página ${p.n}" loading="${pi<3?"eager":"lazy"}" width="1158" height="1638">${tags}</div>
     ${p.tags.length ? `<div class="rodape-pag"><button>Lista de preços desta página</button><div class="lista">${lista}</div></div>` : ""}
@@ -188,7 +191,7 @@ dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 
 // busca
 const todos = [];
-DATA.pages.forEach(p => p.tags.forEach(t => t.i.forEach(i => todos.push({...i, pag:p.n, k:norm(i.n+" "+t.t+" "+i.c)}))));
+DATA.pages.forEach(p => p.tags.forEach(t => t.i.forEach(i => todos.push({...i, pag:p.n, k:norm(i.n+" "+t.t+" "+(t.g||"")+" "+i.c)}))));
 DATA.outros.forEach(i => todos.push({...i, pag:null, k:norm(i.n+" "+i.c)}));
 const q = document.getElementById("q"), res = document.getElementById("resultados");
 q.addEventListener("input", () => {

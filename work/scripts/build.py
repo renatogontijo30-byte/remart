@@ -1,7 +1,7 @@
 import json, os, sys, re
 import pymupdf
 sys.path.insert(0, os.path.dirname(__file__))
-from mapa import MAPA, EXTRAS, ABAIXO, SECOES, MANUAIS
+from mapa import MAPA, EXTRAS, ABAIXO, SECOES, MANUAIS, INDIVIDUAIS
 
 BASE = 'C:/Users/thais/Desktop/site-remart'
 PDF = 'C:/Users/thais/Downloads/Catálogo Remart  16-12.pdf'
@@ -40,6 +40,10 @@ for pg in range(1, len(doc) + 1):
     for (epg, nome, x, y, codes) in EXTRAS:
         if epg == pg:
             tags.append({'t': nome, 'x': x, 'y': y, 'below': False, 'i': itens(codes)})
+    for (ipg, grupo, y, pontos) in INDIVIDUAIS:
+        if ipg == pg:
+            for x, c in pontos:
+                tags.append({'t': T[c]['nome'], 'g': grupo, 'x': x, 'y': y, 'below': False, 'i': itens(c)})
     tags.sort(key=lambda t: (round(t['y'] / 4), t['x']))
     pages.append({'n': pg, 'sec': SECOES.get(pg), 'tags': tags})
 
