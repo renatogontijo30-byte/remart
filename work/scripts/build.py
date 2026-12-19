@@ -1,12 +1,14 @@
 import json, os, sys, re
 import pymupdf
 sys.path.insert(0, os.path.dirname(__file__))
-from mapa import MAPA, EXTRAS, ABAIXO, SECOES
+from mapa import MAPA, EXTRAS, ABAIXO, SECOES, MANUAIS
 
 BASE = 'C:/Users/thais/Desktop/site-remart'
 PDF = 'C:/Users/thais/Downloads/Catálogo Remart  16-12.pdf'
 G = json.load(open(f'{BASE}/work/groups.json', encoding='utf8'))
 T = {r['cod']: r for r in json.load(open(f'{BASE}/work/tabela.json', encoding='utf8'))}
+
+for c, (n, p) in MANUAIS.items(): T[c] = {'cod': '', 'nome': n, 'preco': p}
 
 doc = pymupdf.open(PDF)
 W, H = doc[0].rect.width, doc[0].rect.height
@@ -20,7 +22,7 @@ def itens(codes):
         if c not in T:
             print('CODIGO NAO ENCONTRADO', c); continue
         usados.append(c)
-        out.append({'c': c, 'n': T[c]['nome'], 'p': T[c]['preco']})
+        out.append({'c': T[c]['cod'], 'n': T[c]['nome'], 'p': T[c]['preco']})
     return out
 
 pages = []

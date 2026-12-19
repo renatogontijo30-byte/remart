@@ -49,7 +49,7 @@ MAPA = {
 
 # Produtos sem rótulo no catálogo: (página, nome, x%, y%) do ponto da etiqueta, códigos
 EXTRAS = [
- (3, 'BOLACHAS MARILAN', 33, 80.5, '543 329 a12 699'),
+ (3, 'BOLACHAS MARILAN', 33, 80.5, '543 329 m1 a12 699'),
  (3, 'CREAM CRACKER FOGÃO DA ROÇA', 74.5, 80.5, '67'),
  (3, 'BOLACHAS FOGÃO DA ROÇA', 51, 97, '64 68 66 65'),
  (8, 'BALAS 500 G', 50, 63, '775 41 2 683 681 282 49 50 665 704 611 42'),
@@ -59,3 +59,7 @@ EXTRAS = [
 ABAIXO = {(22, 2)}
 
 SECOES = {2:'Bomboniere', 11:'Bebidas', 15:'Alimentos', 23:'Perfumaria', 34:'Armarinho', 43:'Limpeza'}
+
+# Produtos que estão no catálogo mas não na tabela do sistema (preço confirmado pelo usuário).
+# Se o nome entrar na tabela depois, apagar daqui e usar o código da tabela.
+MANUAIS = {'m1': ('BOLACHA MARILAN LEITE 300 GR', '5,39')}  # confirmado em 19/12/2026
