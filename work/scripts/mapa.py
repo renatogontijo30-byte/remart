@@ -104,7 +104,10 @@ INDIVIDUAIS = [
  (22, 'CONDIMENTOS MOINHO DE VENTO', 19.3, [(10.9,'215'), (30.4,'304'), (50,'340'), (68.8,'371'), (87.8,'162')], 'medio'),
  (22, 'CONDIMENTOS MOINHO DE VENTO', 35.9, [(11.2,'336'), (29.6,'5'), (49.5,'148'), (68.6,'720'), (87.7,'715')], 'medio'),
  (22, 'CONDIMENTOS MOINHO DE VENTO', 53.8, [(11.2,'376'), (30.4,'377'), (49.9,'92'), (68.7,'91'), (87.7,'149')], 'medio'),
- (22, 'CONDIMENTOS MOINHO DE VENTO', 76, [(12.5,'706')], 'medio'),
+ (22, 'CONDIMENTOS MOINHO DE VENTO', 76, [(12.5,'706','c/ 15')], 'medio'),
  (22, 'PIMENTA E CANELA EM PÓ', 77.4, [(40,'378'), (59.2,'93')], 'medio'),
- (22, 'BICARBONATO', 98.4, [(37.9,'59'), (65.1,'60')], 'medio'),
+ (22, 'BICARBONATO', 98.4, [(37.9,'59','c/ 12'), (65.1,'60','c/ 12')], 'medio'),
 ]
+
+# nomes completados por confirmação do usuário (a tabela não diz)
+NOMES = {'59': 'BICARBONATO 100 GR C/ 12'}

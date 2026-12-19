@@ -1,7 +1,7 @@
 import json, os, sys, re
 import pymupdf
 sys.path.insert(0, os.path.dirname(__file__))
-from mapa import MAPA, EXTRAS, ABAIXO, SECOES, MANUAIS, INDIVIDUAIS
+from mapa import MAPA, EXTRAS, ABAIXO, SECOES, MANUAIS, INDIVIDUAIS, NOMES
 
 BASE = 'C:/Users/thais/Desktop/site-remart'
 PDF = 'C:/Users/thais/Downloads/Catálogo Remart  16-12.pdf'
@@ -9,6 +9,7 @@ G = json.load(open(f'{BASE}/work/groups.json', encoding='utf8'))
 T = {r['cod']: r for r in json.load(open(f'{BASE}/work/tabela.json', encoding='utf8'))}
 
 for c, (n, p) in MANUAIS.items(): T[c] = {'cod': '', 'nome': n, 'preco': p}
+for c, n in NOMES.items(): T[c]['nome'] = n
 
 doc = pymupdf.open(PDF)
 W, H = doc[0].rect.width, doc[0].rect.height
@@ -42,8 +43,8 @@ for pg in range(1, len(doc) + 1):
             tags.append({'t': nome, 'x': x, 'y': y, 'below': False, 'i': itens(codes)})
     for (ipg, grupo, y, pontos, tam) in INDIVIDUAIS:
         if ipg == pg:
-            for x, c in pontos:
-                tags.append({'t': T[c]['nome'], 'g': grupo, 's': tam, 'x': x, 'y': y, 'below': False, 'i': itens(c)})
+            for x, c, *qtd in pontos:
+                tags.append({'t': T[c]['nome'], 'g': grupo, 's': tam, 'x': x, 'y': y, 'below': False, 'i': itens(c), **({'q': qtd[0]} if qtd else {})})
     tags.sort(key=lambda t: (round(t['y'] / 4), t['x']))
     pages.append({'n': pg, 'sec': SECOES.get(pg), 'tags': tags})
 

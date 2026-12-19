@@ -54,6 +54,7 @@
   .tag.oculto{display:none}
   .tag.medio{padding:.4cqw .7cqw .25cqw}
   .tag.medio .v{font-size:3.1cqw}
+  .tag.medio .l{font-size:2cqw;line-height:1.15}
   .rodape-pag{line-height:1.4;border-top:1px solid #f0e4da}
   .rodape-pag button{all:unset;cursor:pointer;display:block;width:100%;padding:10px 16px;font-size:14px;font-weight:600;color:var(--marrom)}
   .rodape-pag button::after{content:" ▾"}
@@ -128,7 +129,7 @@ function curtos(itens){
 function tagHTML(t, pi, ti){
   const precos = [...new Set(t.i.map(i => i.p))];
   const r = (((pi*7 + ti*13) % 7) - 3) * 0.8;
-  if (t.g) return tagBase(t, pi, ti, 0, `<div class="v">${t.i[0].p}</div>`, " " + t.s);
+  if (t.g) return tagBase(t, pi, ti, 0, `<div class="v">${t.i[0].p}</div>${t.q ? `<div class="l">${t.q}</div>` : ""}`, " " + t.s);
   let corpo;
   if (precos.length === 1){
     corpo = `<div class="v"><small>R$</small>${precos[0]}</div>` + (t.i.length > 1 ? `<div class="l">cada</div>` : "");
