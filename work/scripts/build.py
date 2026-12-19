@@ -40,10 +40,10 @@ for pg in range(1, len(doc) + 1):
     for (epg, nome, x, y, codes) in EXTRAS:
         if epg == pg:
             tags.append({'t': nome, 'x': x, 'y': y, 'below': False, 'i': itens(codes)})
-    for (ipg, grupo, y, pontos) in INDIVIDUAIS:
+    for (ipg, grupo, y, pontos, tam) in INDIVIDUAIS:
         if ipg == pg:
             for x, c in pontos:
-                tags.append({'t': T[c]['nome'], 'g': grupo, 'x': x, 'y': y, 'below': False, 'i': itens(c)})
+                tags.append({'t': T[c]['nome'], 'g': grupo, 's': tam, 'x': x, 'y': y, 'below': False, 'i': itens(c)})
     tags.sort(key=lambda t: (round(t['y'] / 4), t['x']))
     pages.append({'n': pg, 'sec': SECOES.get(pg), 'tags': tags})
 

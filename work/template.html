@@ -51,6 +51,8 @@
   .tag.compacta .l{font-size:1.15cqw}
   .tag.mini{padding:.35cqw .5cqw .2cqw;border-width:max(1.5px,.28cqw)}
   .tag.mini .v{font-size:2.6cqw}
+  .tag.medio{padding:.4cqw .7cqw .25cqw}
+  .tag.medio .v{font-size:3.1cqw}
   .rodape-pag{line-height:1.4;border-top:1px solid #f0e4da}
   .rodape-pag button{all:unset;cursor:pointer;display:block;width:100%;padding:10px 16px;font-size:14px;font-weight:600;color:var(--marrom)}
   .rodape-pag button::after{content:" ▾"}
@@ -125,7 +127,7 @@ function curtos(itens){
 function tagHTML(t, pi, ti){
   const precos = [...new Set(t.i.map(i => i.p))];
   const r = (((pi*7 + ti*13) % 7) - 3) * 0.8;
-  if (t.g) return tagBase(t, pi, ti, 0, `<div class="v">${t.i[0].p}</div>`, " mini");
+  if (t.g) return tagBase(t, pi, ti, 0, `<div class="v">${t.i[0].p}</div>`, " " + t.s);
   let corpo;
   if (precos.length === 1){
     corpo = `<div class="v"><small>R$</small>${precos[0]}</div>` + (t.i.length > 1 ? `<div class="l">cada</div>` : "");
@@ -159,7 +161,11 @@ DATA.pages.forEach((p, pi) => {
   if (p.sec){ html += `<h2 class="secao" id="sec-${p.n}">${p.sec}</h2>`; navh += `<a href="#sec-${p.n}">${p.sec}</a>`; }
   if (p.n === 49){ html += `<h2 class="secao" id="sec-49">Farmácia</h2>`; navh += `<a href="#sec-49">Farmácia</a>`; }
   const tags = p.tags.map((t, ti) => tagHTML(t, pi, ti)).join("");
-  const lista = p.tags.map((t, k) => (t.g && k && p.tags[k-1].g === t.g ? "" : `<h4>${esc(t.g || t.t)}</h4>`) + t.i.map(i => itemHTML(i)).join("")).join("");
+  const lista = p.tags.map((t, k) => {
+    const grupo = t.g ? p.tags.filter(x => x.g === t.g) : [t];
+    if (grupo[0] !== t) return "";
+    return `<h4>${esc(t.g || t.t)}</h4>` + grupo.flatMap(x => x.i).map(i => itemHTML(i)).join("");
+  }).join("");
   html += `<section class="pagina" id="pag-${p.n}">
     <div class="folha"><img src="img/p${String(p.n).padStart(2,"0")}.jpg" alt="Catálogo Remart, página ${p.n}" loading="${pi<3?"eager":"lazy"}" width="1158" height="1638">${tags}</div>
     ${p.tags.length ? `<div class="rodape-pag"><button>Lista de preços desta página</button><div class="lista">${lista}</div></div>` : ""}
