@@ -51,7 +51,6 @@ EXTRAS = [
  (3, 'BOLACHAS MARILAN', 33, 80.5, '543 329 m1 a12 699'),
  (3, 'CREAM CRACKER FOGÃO DA ROÇA', 74.5, 80.5, '67'),
  (3, 'BOLACHAS FOGÃO DA ROÇA', 51, 97, '64 68 66 65'),
- (8, 'BALAS 500 G', 50, 63, '775 41 2 683 681 282 49 50 665 704 611 42'),
 ]
 
 # rótulos cuja etiqueta vai abaixo do texto (fotos ficam embaixo)
@@ -73,4 +72,7 @@ INDIVIDUAIS = [
  (4, 'BALAS FINI 80G', 20.6, [(90.7,'794')], 'medio'),
  (4, 'BALAS FINI 80G', 36.8, [(90.7,'795')], 'medio'),
  (4, 'BALAS FINI 80G', 53.0, [(91.2,'793')], 'medio'),
+ (8, 'BALAS PACOTE', 22.3, [(13.5,'775'), (37.6,'2'), (61.2,'683'), (84.7,'41')], 'medio'),
+ (8, 'BALAS PACOTE', 43.1, [(13.5,'50'), (38,'681'), (62.6,'282'), (85.5,'49')], 'medio'),
+ (8, 'BALAS PACOTE', 64.3, [(13.9,'665'), (40,'704'), (63.6,'611'), (86.1,'42')], 'medio'),
 ]
