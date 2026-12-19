@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from mapa import MAPA, EXTRAS, ABAIXO, SECOES
 
 BASE = 'C:/Users/thais/Desktop/site-remart'
-PDF = 'C:/Users/thais/Downloads/Catálogo Remart 27-11.pdf'
+PDF = 'C:/Users/thais/Downloads/Catálogo Remart  16-12.pdf'
 G = json.load(open(f'{BASE}/work/groups.json', encoding='utf8'))
 T = {r['cod']: r for r in json.load(open(f'{BASE}/work/tabela.json', encoding='utf8'))}
 

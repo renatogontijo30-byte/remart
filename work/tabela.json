@@ -205,11 +205,6 @@
 "preco": "6,49"
 },
 {
-"cod": "637",
-"nome": "AMENDOIM JAPONES CLASSIC 70 GR",
-"preco": "3,20"
-},
-{
 "cod": "448",
 "nome": "AMENDOIM NATURAL POTE 190 GR",
 "preco": "6,49"
@@ -617,7 +612,7 @@
 {
 "cod": "54",
 "nome": "BEBIDA VINHO DO VALE",
-"preco": "4,75"
+"preco": "5,40"
 },
 {
 "cod": "591",
@@ -2496,8 +2491,8 @@
 },
 {
 "cod": "646",
-"nome": "MILHO PIPOCA FOGAO ROÇA 10X500 GR",
-"preco": "31,90"
+"nome": "MILHO PIPOCA FOGAO PACHA 10X500 GR",
+"preco": "35,90"
 },
 {
 "cod": "320",
@@ -2548,11 +2543,6 @@
 "cod": "772",
 "nome": "MOLHO DE PIMENTA VERMELHA FONTINI 270 ML",
 "preco": "5,99"
-},
-{
-"cod": "734",
-"nome": "MOLHO INGLES BRASINHA 150 ML",
-"preco": "3,49"
 },
 {
 "cod": "698",
@@ -2807,7 +2797,7 @@
 {
 "cod": "652",
 "nome": "PASTA PINHO MARINA DE 1 LITRO",
-"preco": "11,25"
+"preco": "11,59"
 },
 {
 "cod": "500",
@@ -3330,16 +3320,6 @@
 "preco": "4,69"
 },
 {
-"cod": "a14",
-"nome": "SALGADINHO FABITOS PIMENTA CALABREZA 100 GR",
-"preco": "3,95"
-},
-{
-"cod": "a8",
-"nome": "SALGADINHO PELLETS BACON RUPPERS 10X70 GR",
-"preco": "25,50"
-},
-{
 "cod": "432",
 "nome": "SALSICHA ANGLO 180 GR",
 "preco": "4,89"
@@ -3492,11 +3472,6 @@
 {
 "cod": "433",
 "nome": "SPRAY BUCAL",
-"preco": "5,39"
-},
-{
-"cod": "277",
-"nome": "SUCO DE PIMENTA BRASINHA 150 ML",
 "preco": "5,39"
 },
 {
@@ -3847,27 +3822,17 @@
 {
 "cod": "546",
 "nome": "VELA SAO DOMINGOS 5F",
-"preco": "3,29"
+"preco": "3,45"
 },
 {
 "cod": "537",
 "nome": "VELA SAO DOMINGOS 7F",
-"preco": "6,59"
+"preco": "6,99"
 },
 {
 "cod": "330",
 "nome": "VENENO PARA RATO FENOMENO 24X25 GR",
 "preco": "43,90"
-},
-{
-"cod": "740",
-"nome": "WAFER BAUDUCCO CHOCOLATE 95 GR",
-"preco": "3,39"
-},
-{
-"cod": "610",
-"nome": "WAFER BAUDUCCO MORANGO 92 GR",
-"preco": "3,39"
 },
 {
 "cod": "515",

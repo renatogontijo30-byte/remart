@@ -1,6 +1,6 @@
 import pymupdf, json, sys
 from PIL import Image, ImageDraw
-d=pymupdf.open('C:/Users/thais/Downloads/Catálogo Remart 27-11.pdf')
+d=pymupdf.open('C:/Users/thais/Downloads/Catálogo Remart  16-12.pdf')
 G=json.load(open('C:/Users/thais/Desktop/site-remart/work/groups.json',encoding='utf8'))
 pages=[int(x) for x in sys.argv[1:]]
 for pg in pages:

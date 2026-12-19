@@ -1,5 +1,5 @@
 import pymupdf, json, sys
-PDF='C:/Users/thais/Downloads/Catálogo Remart 27-11.pdf'
+PDF='C:/Users/thais/Downloads/Catálogo Remart  16-12.pdf'
 d=pymupdf.open(PDF)
 res=[]
 for pi,p in enumerate(d):
