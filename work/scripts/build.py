@@ -1,7 +1,7 @@
 import json, os, sys, re
 import pymupdf
 sys.path.insert(0, os.path.dirname(__file__))
-from mapa import MAPA, EXTRAS, ABAIXO, SECOES, MANUAIS, INDIVIDUAIS, NOMES
+from mapa import MAPA, EXTRAS, ABAIXO, SECOES, MANUAIS, INDIVIDUAIS, NOMES, QTD, CURTOS
 
 BASE = 'C:/Users/thais/Desktop/site-remart'
 PDF = 'C:/Users/thais/Downloads/Catálogo Remart  16-12.pdf'
@@ -23,7 +23,7 @@ def itens(codes):
         if c not in T:
             print('CODIGO NAO ENCONTRADO', c); continue
         usados.append(c)
-        out.append({'c': T[c]['cod'], 'n': T[c]['nome'], 'p': T[c]['preco']})
+        out.append({'c': T[c]['cod'], 'n': T[c]['nome'], 'p': T[c]['preco'], **({'k': CURTOS[c]} if c in CURTOS else {})})
     return out
 
 pages = []
@@ -45,6 +45,9 @@ for pg in range(1, len(doc) + 1):
         if ipg == pg:
             for x, c, *qtd in pontos:
                 tags.append({'t': T[c]['nome'], 'g': grupo, 's': tam, 'x': x, 'y': y, 'below': False, 'i': itens(c), **({'q': qtd[0]} if qtd else {})})
+    for t in tags:  # quantidade da caixa/pacote, quando todos os itens da etiqueta têm a mesma
+        qs = {QTD.get(i['c']) for i in t['i']}
+        if len(qs) == 1 and None not in qs: t.setdefault('q', qs.pop())
     tags.sort(key=lambda t: (round(t['y'] / 4), t['x']))
     pages.append({'n': pg, 'sec': SECOES.get(pg), 'tags': tags})
 

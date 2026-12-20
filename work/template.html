@@ -52,6 +52,7 @@
   .tag.mini{padding:.35cqw .5cqw .2cqw;border-width:max(1.5px,.28cqw)}
   .tag.mini .v{font-size:2.6cqw}
   .tag.oculto{display:none}
+  .tag .l.qt{font-size:1.9cqw;line-height:1.15}
   .tag.medio{padding:.4cqw .7cqw .25cqw}
   .tag.medio .v{font-size:3.1cqw}
   .tag.medio .l{font-size:2cqw;line-height:1.15}
@@ -132,9 +133,9 @@ function tagHTML(t, pi, ti){
   if (t.g) return tagBase(t, pi, ti, 0, `<div class="v">${t.i[0].p}</div>${t.q ? `<div class="l">${t.q}</div>` : ""}`, " " + t.s);
   let corpo;
   if (precos.length === 1){
-    corpo = `<div class="v"><small>R$</small>${precos[0]}</div>` + (t.i.length > 1 ? `<div class="l">cada</div>` : "");
+    corpo = `<div class="v"><small>R$</small>${precos[0]}</div>` + (t.i.length > 1 || t.q ? `<div class="l${t.q ? " qt" : ""}">${[t.i.length > 1 ? "cada" : "", t.q || ""].join(" ").trim()}</div>` : "");
   } else if (t.i.length <= 6){
-    const c = curtos(t.i);
+    const c = curtos(t.i).map((s,k) => t.i[k].k || s);
     corpo = t.i.map((i,k) => `<div class="row"><span class="l">${esc(c[k].slice(0,18))}</span><span class="v">${i.p}</span></div>`).join("");
   } else {
     const c = curtos(t.i);
@@ -166,7 +167,7 @@ DATA.pages.forEach((p, pi) => {
   const lista = p.tags.map((t, k) => {
     const grupo = t.g ? p.tags.filter(x => x.g === t.g) : [t];
     if (grupo[0] !== t) return "";
-    return `<h4>${esc(t.g || t.t)}</h4>` + grupo.flatMap(x => x.i).map(i => itemHTML(i)).join("");
+    return `<h4>${esc(t.g || t.t)}</h4>` + grupo.flatMap(x => x.i).filter((i, k, a) => a.findIndex(j => j.c === i.c && j.n === i.n) === k).map(i => itemHTML(i)).join("");
   }).join("");
   html += `<section class="pagina" id="pag-${p.n}">
     <div class="folha"><img src="img/p${String(p.n).padStart(2,"0")}.jpg" alt="Catálogo Remart, página ${p.n}" loading="${pi<3?"eager":"lazy"}" width="1158" height="1638">${tags}</div>
@@ -200,6 +201,8 @@ dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 // busca
 const todos = [];
 DATA.pages.forEach(p => p.tags.forEach(t => t.i.forEach(i => todos.push({...i, pag:p.n, k:norm(i.n+" "+t.t+" "+(t.g||"")+" "+i.c)}))));
+const vistos = new Set();
+for (let k = 0; k < todos.length; k++){ const id = todos[k].c + todos[k].n; if (vistos.has(id)) todos.splice(k--, 1); else vistos.add(id); }
 DATA.outros.forEach(i => todos.push({...i, pag:null, k:norm(i.n+" "+i.c)}));
 const q = document.getElementById("q"), res = document.getElementById("resultados");
 q.addEventListener("input", () => {
