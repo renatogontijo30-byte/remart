@@ -1,7 +1,7 @@
 import json, os, sys, re
 import pymupdf
 sys.path.insert(0, os.path.dirname(__file__))
-from mapa import MAPA, EXTRAS, ABAIXO, SECOES, MANUAIS, INDIVIDUAIS, NOMES, QTD, CURTOS
+from mapa import MAPA, EXTRAS, ABAIXO, SECOES, MANUAIS, INDIVIDUAIS, NOMES, QTD, CURTOS, CONFIRMADAS
 
 BASE = 'C:/Users/thais/Desktop/site-remart'
 PDF = 'C:/Users/thais/Downloads/Catálogo Remart  16-12.pdf'
@@ -10,6 +10,7 @@ T = {r['cod']: r for r in json.load(open(f'{BASE}/work/tabela.json', encoding='u
 
 for c, (n, p) in MANUAIS.items(): T[c] = {'cod': '', 'nome': n, 'preco': p}
 for c, n in NOMES.items(): T[c]['nome'] = n
+for c, q in CONFIRMADAS.items(): T[c]['nome'] += ' ' + q.upper()
 
 doc = pymupdf.open(PDF)
 W, H = doc[0].rect.width, doc[0].rect.height

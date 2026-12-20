@@ -275,3 +275,11 @@ QTD = {c: q for q, cs in {
 
 # nome curto na etiqueta com mais de um preço
 CURTOS = {'387': 'RASO', '386': 'FUNDO', '389': 'RASO', '388': 'FUNDO', '731': '70 W c/ 10', '614': '105 W c/ 10', '85': 'SIMPLES c/ 10', '79': 'DUPLA FACE c/ 12'}
+
+# quantidades confirmadas pelo usuário em 20/12/2026 (a tabela não diz): vão na etiqueta e no fim do nome
+CONFIRMADAS = {c: q for q, cs in {
+ 'c/ 12': '661 777 778 779 415 416 413 414 473 412 550 551 621 164 622 165 166 505 6 29 15 16 17 143 142 160',
+ 'c/ 10': '241',
+}.items() for c in cs.split()}
+QTD.update(CONFIRMADAS)
+QTD.update({c: 'c/ 12' for c in '409 410 411 608 607'.split()})  # Lux: a tabela diz 12X85G
