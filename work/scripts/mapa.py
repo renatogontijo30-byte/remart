@@ -278,7 +278,7 @@ CURTOS = {'387': 'RASO', '386': 'FUNDO', '389': 'RASO', '388': 'FUNDO', '731': '
 
 # quantidades confirmadas pelo usuário em 20/12/2026 (a tabela não diz): vão na etiqueta e no fim do nome
 CONFIRMADAS = {c: q for q, cs in {
- 'c/ 12': '661 777 778 779 415 416 413 414 473 412 550 551 621 164 622 165 166 505 6 29 15 16 17 143 142 160',
+ 'c/ 12': '661 777 778 779 415 416 413 414 473 412 550 551 621 164 622 165 166 505 6 29 15 16 17 143 142 160 140 141',
  'c/ 10': '241',
 }.items() for c in cs.split()}
 QTD.update(CONFIRMADAS)
