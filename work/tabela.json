@@ -720,6 +720,11 @@
 "preco": "5,39"
 },
 {
+"cod": "637",
+"nome": "BOLACHA MARILAN LEITE 300 GR",
+"preco": "5,39"
+},
+{
 "cod": "699",
 "nome": "BOLACHA MARILAN MAIZENA 300 GR",
 "preco": "5,39"
@@ -2245,11 +2250,6 @@
 "preco": "14,95"
 },
 {
-"cod": "731",
-"nome": "LAMPADA HALOGENA (70 WTS ) PACOTE C/10",
-"preco": "35,90"
-},
-{
 "cod": "614",
 "nome": "LAMPADA HALOGENA 105 WTS PACOTE C10",
 "preco": "39,50"
@@ -3397,17 +3397,17 @@
 {
 "cod": "584",
 "nome": "SHAMPOO SEDA LUMINOUS UV 300 ML",
-"preco": "10,89"
+"preco": "11,39"
 },
 {
 "cod": "438",
 "nome": "SHAMPOO SEDA PREBIOTICOS + BIOTINA 325 ML",
-"preco": "10,89"
+"preco": "11,39"
 },
 {
 "cod": "479",
 "nome": "SHAMPOO SEDA TOQUE DE SEDA 325 ML",
-"preco": "10,89"
+"preco": "11,39"
 },
 {
 "cod": "445",
@@ -3702,7 +3702,7 @@
 {
 "cod": "495",
 "nome": "TINTA COR&TON PRETO AZULADO 1.0",
-"preco": "13,59"
+"preco": "13,79"
 },
 {
 "cod": "587",

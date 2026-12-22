@@ -5,7 +5,7 @@ MAPA = {
  4: {3:'538 52', 4:'771 769 774 770', 5:'776 448 472 642'},
  5: {0:'717 580', 1:'178', 2:'132 758', 3:'121', 4:'57 493', 5:'542', 6:'444 43', 7:'499'},
  6: {0:'716', 1:'535', 2:'124 125', 3:'129', 4:'131', 5:'128', 6:'136', 7:'623 796', 8:'528', 9:'624', 10:'137 139 138 678'},
- 7: {0:'694 660', 1:'133 135', 2:'601', 3:'134', 4:'269', 5:'337', 6:'792', 7:'127 126', 8:'612 641', 9:'655', 10:'714 311'},
+ 7: {2:'601', 3:'134', 4:'269', 5:'337', 6:'792', 7:'127 126', 8:'612 641', 9:'655', 10:'714 311'},
  8: {0:'44 47 45 48 46 786'},
  9: {1:'115 465 789 117 116 118 119 713'},
  10: {0:'100 98 101 99'},
@@ -26,7 +26,7 @@ MAPA = {
  28: {1:'168', 2:'621 164 622', 4:'566', 5:'167'},
  29: {0:'184 175 183 185 187 186', 2:'657 88 686 649 597'},
  30: {4:'563', 5:'6', 6:'280', 9:'161'},
- 31: {0:'a11 487 489 488 122 490 492 491 494', 1:'270', 2:'405', 3:'384', 4:'256 248'},
+ 31: {0:'495 a11 487 489 488 122 490 492 491 494', 1:'270', 2:'405', 3:'384', 4:'256 248'},
  32: {3:'379', 4:'348'},
  33: {1:'61 62 63', 2:'365 590 589 366'},
  35: {0:'693', 2:'442', 3:'290', 6:'548'},
@@ -40,14 +40,13 @@ MAPA = {
  44: {1:'604', 5:'18', 6:'225 226 227', 7:'765 745 766'},
  45: {3:'687 688 689 690 691', 4:'615', 6:'633 497 658', 8:'421 420', 11:'434'},
  46: {1:'355', 2:'36', 4:'481', 6:'352', 8:'483'},
- 47: {1:'342 343 344', 2:'84 83', 4:'408', 5:'a7', 6:'407', 7:'97', 8:'51'},
+ 47: {0:'85', 1:'342 343 344', 2:'84 83', 4:'408', 5:'a7', 6:'407', 7:'97', 8:'51'},
  48: {2:'406', 4:'509', 8:'158'},
  49: {0:'527', 1:'526 653', 2:'666', 3:'524', 4:'533', 5:'532', 6:'536', 8:'520', 9:'522', 10:'562', 11:'561', 12:'577'},
 }
 
 # Produtos sem rótulo no catálogo: (página, nome, x%, y%) do ponto da etiqueta, códigos
 EXTRAS = [
- (47, 'BUCHA VASILHA', 82.5, 20.9, '85 79'),
  (29, 'DESODORANTE AERO ABOVE', 56.5, 55.6, '207 206 205 204'),
  (29, 'DESODORANTE ROLL ON REXONA', 31.5, 77, '200 203 201 202 189 188'),
  (29, 'DESODORANTE ROLL ON SKALA', 81, 77, '571 656 332 334'),
@@ -56,13 +55,12 @@ EXTRAS = [
  (33, 'FRALDA PERSONAL', 50.5, 24, '249 250 251'),
  (39, 'PRATO DESCARTÁVEL 15CM', 12.3, 29.2, '387 386'),
  (39, 'PRATO DESCARTÁVEL 21CM', 31, 29.2, '389 388'),
- (40, 'LÂMPADA HALÓGENA', 14, 21.9, '731 614'),
  (10, 'CHICLETE POOSH', 50, 46, '106 107 109 108'),
  (10, 'CHICLETE TATUAGEM', 50, 68, '112 111 110 113'),
  (10, 'CHICLETE CAIXINHA', 26, 94, '102 104'),
  (10, 'CHICLETE ZONE', 65.4, 94, '120'),
  (10, 'CHICLETE DANCLETS', 88, 95, '105'),
- (3, 'BOLACHAS MARILAN', 33, 80.5, '543 329 m1 a12 699'),
+ (3, 'BOLACHAS MARILAN', 33, 80.5, '543 329 637 a12 699'),
  (3, 'CREAM CRACKER FOGÃO DA ROÇA', 74.5, 80.5, '67'),
  (3, 'BOLACHAS FOGÃO DA ROÇA', 51, 97, '64 68 66 65'),
 ]
@@ -74,10 +72,16 @@ SECOES = {2:'Bomboniere', 11:'Bebidas', 15:'Alimentos', 23:'Perfumaria', 34:'Arm
 
 # Produtos que estão no catálogo mas não na tabela do sistema (preço confirmado pelo usuário).
 # Se o nome entrar na tabela depois, apagar daqui e usar o código da tabela.
-MANUAIS = {'m1': ('BOLACHA MARILAN LEITE 300 GR', '5,39')}  # confirmado em 19/12/2026
+MANUAIS = {}  # Marilan Leite entrou na tabela de 22/12/2026 (código 637)
 
 # Um preço embaixo de cada produto: (página, título do grupo, y%, [(x%, código), ...], tamanho mini|medio)
 INDIVIDUAIS = [
+ (7, 'PAÇOCA', 26, [(12.5, '133')], 'medio'),
+ (7, 'PAÇOCA', 24, [(40.5, '135')], 'medio'),
+ (7, 'PAÇOCA ZERO', 23.8, [(55.5, '694')], 'medio'),
+ (7, 'PAÇOCA', 21.8, [(84, '660')], 'medio'),
+ (27, 'BUCHA PARA BANHO', 28, [(27, '79')], 'medio'),
+ (40, 'LÂMPADA HALÓGENA', 21.9, [(12, '614', '105 W c/ 10')], 'medio'),
  (30, 'AMONIA', 22.6, [(63.2, '29')], 'medio'),
  (30, 'GLICERINA', 22.6, [(76.8, '268')], 'medio'),
  (30, 'ÁGUA BORICADA', 21.9, [(90.2, '13')], 'medio'),
@@ -145,7 +149,6 @@ INDIVIDUAIS = [
  (30, 'ÓLEO UVA E AMÊNDOAS', 49.5, [(44.2, '630'), (56.3, '338')], 'medio'),
  (30, 'ALGODÃO', 73.6, [(24.7, '26'), (48.2, '25'), (72.7, '24')], 'medio'),
  (30, 'BAND-AID E CURATIVO COTTON', 94.9, [(49.5, '172'), (69.3, '171')], 'medio'),
- (31, 'TINTA COR&TON PRETO AZULADO 1.0', 24.1, [(9.5, '495')], 'medio'),
  (32, 'CORTADOR DE UNHA', 26.2, [(16.8, '160'), (39.5, '159')], 'medio'),
  (32, 'ALICATE', 26.2, [(58.5, '27'), (78, '28')], 'medio'),
  (32, 'LIXA PARA UNHA', 50, [(39, '302'), (64, '303')], 'medio'),
@@ -274,7 +277,7 @@ QTD = {c: q for q, cs in {
 }.items() for c in cs.split()}
 
 # nome curto na etiqueta com mais de um preço
-CURTOS = {'387': 'RASO', '386': 'FUNDO', '389': 'RASO', '388': 'FUNDO', '731': '70 W c/ 10', '614': '105 W c/ 10', '85': 'SIMPLES c/ 10', '79': 'DUPLA FACE c/ 12'}
+CURTOS = {'387': 'RASO', '386': 'FUNDO', '389': 'RASO', '388': 'FUNDO'}
 
 # quantidades confirmadas pelo usuário em 20/12/2026 (a tabela não diz): vão na etiqueta e no fim do nome
 CONFIRMADAS = {c: q for q, cs in {
@@ -283,3 +286,4 @@ CONFIRMADAS = {c: q for q, cs in {
 }.items() for c in cs.split()}
 QTD.update(CONFIRMADAS)
 QTD.update({c: 'c/ 12' for c in '409 410 411 608 607'.split()})  # Lux: a tabela diz 12X85G
+QTD.update({'85': 'c/ 10', '79': 'c/ 12', '614': 'c/ 10', '133': 'c/ 50', '135': 'c/ 50', '694': '12x23 g', '660': 'c/ 100'})
