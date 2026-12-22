@@ -292,4 +292,4 @@ QTD.update({c: 'c/ 12' for c in '409 410 411 608 607'.split()})  # Lux: a tabela
 QTD.update({'85': 'c/ 10', '79': 'c/ 12', '614': 'c/ 10', '133': 'c/ 50', '135': 'c/ 50', '694': '12x23 g', '660': 'c/ 100'})
 QTD.update({'717': 'c/ 18', '580': 'c/ 24', '132': 'c/ 48', '758': 'c/ 12'})
 # descrição na etiqueta (pedido do usuário em 22/12/2026)
-QTD.update({'355': 'algodão estampado', '246': '30x50 cm', '247': '40x60 cm'})
+QTD.update({'355': 'c/ 12', '246': 'c/ 12', '247': 'c/ 12'})
